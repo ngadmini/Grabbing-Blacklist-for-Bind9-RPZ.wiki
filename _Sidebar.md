@@ -4,6 +4,7 @@
 - [Fitting Environment](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment)
   - [Change to Your BIND9-server FQDN or IP-address](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-to-your-bind9-server-fqdn-or-ip-address)
   - [Change Your BIND9-server directory structure](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-your-bind9-server-directory-structure)
+  - [Change Your BIND9 Configuration Files](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-your-bind9-configuration-files)
 - [Passwordless SSH](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH)
   - [Pointers](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH#pointers)
   - [Create SSH Key](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH#create-ssh-key)
