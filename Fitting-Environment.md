@@ -19,7 +19,7 @@
     ~$ grep -n "INCLUDE" rpz.adultaa
     rpz.adultaa:15:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
     ~$ mkdir /etc/bind/zones-rpz
-	 ~$ ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/zones-rpz
+	 ~$ ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/
 ### Change Your BIND9 Configuration Files
 Depending on your preference, usually adjustments are made to the **named.cond and named.conf.local** associated with **Response Policy Zone**. Below is mine :
 #### named.conf
