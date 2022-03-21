@@ -5,7 +5,7 @@
     grab_scp.sh:17:HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
     grab_cereal.sh:42:   HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
 
-	 # us FQDN
+    # use FQDN
     ~$ sed -i.bak "s/rpz.warnet-ersa.net/your.bind9-server.example/" *.sh
 
     # OR use IP-address
