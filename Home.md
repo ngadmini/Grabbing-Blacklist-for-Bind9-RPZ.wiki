@@ -186,9 +186,9 @@ FOUND:  11 complete
 all serial zones incremented to 2022031703
 
 [4'th] TASK:
-Create archive dBase RPZ : /home/rpz-2022-03-17.tar.gz
+Create archive of RPZ dBase on rpz.warnet-ersa.net: /home/rpz-2022-03-17.tar.gz
 Find and remove old RPZ's archive file 
-Copying latest RPZ dBase files to rpz.warnet-ersa.net
+Syncronizing the latest RPZ dBase files to rpz.warnet-ersa.net
 HOST : rpz.warnet-ersa.net scheduled for reboot at 09:01:31 WIB
 
 TASK[s] based on 4'th options: DONE
