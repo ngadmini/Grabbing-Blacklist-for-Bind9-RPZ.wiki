@@ -16,9 +16,11 @@
     ~$ sed -i.bak "123s/^.*$/\/anywhere_you_want/" grab_lib.sh
 -->
 ### Change Your BIND9-server directory structure
+For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v2.2/gb4rpz-V2.2.tar.gz) to BIND9-server
     ~$ grep -n "INCLUDE" rpz.adultaa
     rpz.adultaa:15:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
     ~$ mkdir /etc/bind/zones-rpz
+    ~$ scp gb4rpz-V2.2/{db,rpz}.* root@your.fqdn.bind9-server:/etc/bind/zones-rpz
     ~$ ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/
 ### Change Your BIND9 Configuration Files
 Depending on your preference, usually adjustments are made to the **named.cond and named.conf.local** associated with **Response Policy Zone**. Below is mine :
