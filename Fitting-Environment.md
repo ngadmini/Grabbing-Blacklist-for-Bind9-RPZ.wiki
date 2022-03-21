@@ -1,8 +1,8 @@
 ### Change to Your BIND9-server FQDN or IP-address
-	 ~$ grep -n "rpz.warnet-ersa.net" grab_{http,scp,cereal}.sh
-	 grab_http.sh:181:HOST="rpz.warnet-ersa.net"		# fqdn or ip-address
-	 grab_scp.sh:17:HOST="rpz.warnet-ersa.net"		# fqdn or ip-address
-	 grab_cereal.sh:42:      HOST="rpz.warnet-ersa.net"
+    ~$ grep -n "rpz.warnet-ersa.net" grab_{http,scp,cereal}.sh
+    grab_http.sh:181:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
+    grab_scp.sh:17:HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
+    grab_cereal.sh:42:   HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
 
 	 # us FQDN
     ~$ sed -i.bak "s/rpz.warnet-ersa.net/your.bind9-server.example/" *.sh
