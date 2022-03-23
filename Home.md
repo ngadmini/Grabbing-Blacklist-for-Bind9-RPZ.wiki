@@ -59,7 +59,8 @@ Processing for ADULT CATEGORY with (3) additional remote file(s)
     acquired: 4.369.844 entries.
 
 Processing for REDIRECTOR CATEGORY with (2) additional remote file(s)
-   Xtracting: blocklistproject.github.io/..?../porn-nl.txt                      DONE
+   Xtracting: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
+   Xtracting: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
       fixing: bads, duplicates and false entries at REDIRECTOR                  DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 108.712 entries.
