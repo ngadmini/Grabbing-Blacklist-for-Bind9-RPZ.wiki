@@ -52,8 +52,9 @@ Processing for TRUST+ CATEGORY with (2) additional remote file(s)
     acquired: 825.638 entries.
 
 Processing for ADULT CATEGORY with (3) additional remote file(s)
-   Xtracting: dsi.ut-capitole.fr/..?../gambling.tar.gz                          DONE
-   Obtaining: Porn domains from trust+                                          DONE
+   Obtaining: Porn domains from adult.tar.gz                                    DONE
+   Obtaining: Porn domains from trust+ category                                 DONE
+   Obtaining: Porn domains from db_trustpositif                                 DONE
       fixing: bads, duplicates and false entries at ADULT                       DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 4.369.844 entries.
