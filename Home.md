@@ -34,15 +34,14 @@ PREPARING TASK: Check the Remote Files isUP or isDOWN
 --------------------
 All URLS of remote file isUP.
 
-PERFORMING TASK. Obtaining CATEGORY of domains
+PERFORMING TASK. Initiating CATEGORY of domains
        ADULT: dsi.ut-capitole.fr/..?../adult.tar.gz                             DONE
     GAMBLING: dsi.ut-capitole.fr/..?../gambling.tar.gz                          DONE
     PHISHING: dsi.ut-capitole.fr/..?../phishing.tar.gz                          DONE
    PUBLICITE: dsi.ut-capitole.fr/..?../publicite.tar.gz                         DONE
   REDIRECTOR: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
          VPN: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
- adding IPV4: to accommodate ipv4 entries from the others category              DONE
-    obtained: adult ipv4 malware publicite redirector trust+ (6 CATEGORIES)
+  initiating: adult ipv4 malware publicite redirector trust+ (6 CATEGORIES)     DONE
 
 Processing for TRUST+ CATEGORY with (2) additional remote file(s)
       grab_6: blocklistproject.github.io/..?../porn-nl.txt                      DONE
