@@ -27,6 +27,16 @@ For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file](
     # jump to BIND9-server
     ~$ ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/
 ```
+### Change to Your Current Local Time
+There is the Indonesia Western Standard Time (WIB), Indonesia Central Standard Time (WITA), and Indonesia Eastern Standard Time (WIT). So, change according to your local time
+```
+    ngadimin@q4os:~/Documents/rpz_workdir$ grep -n WIB *.sh
+    grab_lib.sh:132:         printf "HOST : \x1b[92m%s\x1b[0m scheduled for reboot at %s WIB\n" "$1" "$(faketime -f '+5m' date +%H:%M:%S)"
+
+    # example if your Current Local Time is Indonesia Central Standard Time (WITA)
+    ngadimin@q4os:~/Documents/rpz_workdir$ sed -i.bak 's/WIB/WITA/g' grab_lib.sh
+```
+
 ### Change Your BIND9 Configuration Files
 Depending on your preference, usually adjustments are made to the **named.cond and named.conf.local** associated with **Response Policy Zone**. Below is mine :
 #### named.conf
