@@ -3,6 +3,7 @@
   - [The Output Display](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Home#the-output-display)
 - [Fitting Environment](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment)
   - [Change to Your BIND9-server FQDN or IP-address](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-to-your-bind9-server-fqdn-or-ip-address)
+  - [Change to Your Current Local Time](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-to-your-current-local-time)
   - [Change Your BIND9-server directory structure](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-your-bind9-server-directory-structure)
   - [Change Your BIND9 Configuration Files](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-your-bind9-configuration-files)
     - [named.conf](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#namedconf)
