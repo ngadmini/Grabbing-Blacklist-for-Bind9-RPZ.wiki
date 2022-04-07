@@ -51,16 +51,16 @@ Processing for TRUST+ CATEGORY with (2) additional remote file(s)
     acquired: 825.638 entries.
 
 Processing for ADULT CATEGORY with (3) additional remote file(s)
-   Obtaining: Porn domains from adult.tar.gz                                    DONE
-   Obtaining: Porn domains from trust+ category                                 DONE
-   Obtaining: Porn domains from db_trustpositif                                 DONE
+      grab_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             DONE
+      grab_6: blocklistproject.github.io/..?../porn-nl.txt                      DONE
+      grab_7: raw.githubusercontent.com/..?../db_trustpositif                   DONE
       fixing: bads, duplicates and false entries at ADULT                       DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 4.369.844 entries.
 
 Processing for REDIRECTOR CATEGORY with (2) additional remote file(s)
-   Xtracting: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
-   Xtracting: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
+      grab_4: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
+      grab_5: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
       fixing: bads, duplicates and false entries at REDIRECTOR                  DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 108.712 entries.
@@ -119,7 +119,7 @@ CHOOSE one of the following options :
    2. option [1] and rewriting all domain lists to RPZ format (db.* files)
    3. option [1,2] and incrementing serial at zone files (rpz.* files)
    4. option [1,2,3] and copying latest rpz.* and db.* files to rpz.warnet-ersa.net
-ENTER choice number [1-4] or [*] to QUIT        4
+ENTER: [1|2|3|4] or [*] to QUIT        4
 
 4'th TASK option chosen
 CONTINUED to : ~eliminating duplicate entries between domain lists

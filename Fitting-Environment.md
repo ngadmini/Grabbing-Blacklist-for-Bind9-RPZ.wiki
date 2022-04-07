@@ -2,14 +2,14 @@
 ```
     ~$ grep -n "rpz.warnet-ersa.net" *.sh
     grab_cereal.sh:38:   HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
-    grab_http.sh:182:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
+    grab_http.sh:178:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
     grab_scp.sh:17:HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
 
     # use FQDN
     ~$ sed -i.bak "s/rpz.warnet-ersa.net/your.bind9-server.example/" *.sh
 
     # OR use IP-address
-    ~$ sed -i.bak "s/rpz.warnet-ersa.net/IP-address of your bind9-server/" *.sh
+    ~$ sed -i.bak "s/rpz.warnet-ersa.net/IP-address.of.your.bind9-server/" *.sh
 ```
 ### Change to Your Current Local Time
 There is the Indonesia Western Standard Time (WIB), Indonesia Central Standard Time (WITA), and Indonesia Eastern Standard Time (WIT). So, change according to your local time
