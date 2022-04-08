@@ -8,7 +8,7 @@
     130:         ssh root@"$1" "shutdown -r 5 --no-wall >> /dev/null 2>&1"
     133:         #ssh root@"$1" "rndc reload"
 ## Create SSH Key
-    Execute ssh-keygen [1]
+    Execute ssh-keygen
     Hit enter at every questions
     It's create two files, id_rsa and id_rsa.pub in dir ~/.ssh/
     Copy id_rsa.pub to your bind9-server
