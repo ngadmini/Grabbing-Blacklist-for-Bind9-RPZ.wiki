@@ -121,7 +121,7 @@ CHOOSE one of the following options :
    4. option [1,2,3] and [rsync]ronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
 ENTER: [1|2|3|4] or [*] to QUIT 4
 
-4'st TASK option chosen
+4'th TASK option chosen
 CONTINUED to : ~eliminating duplicate entries between domain lists
                ~rewriting all domain lists to RPZ format [db.* files]
                ~incrementing serial zone files [rpz.*]
