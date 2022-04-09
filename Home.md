@@ -116,17 +116,19 @@ WARNING: there are still remaining duplicate entries between domain lists.
 
 CHOOSE one of the following options :
    1. eliminating duplicate entries between domain lists
-   2. option [1] and rewriting all domain lists to RPZ format (db.* files)
-   3. option [1,2] and incrementing serial at zone files (rpz.* files)
-   4. option [1,2,3] and copying latest rpz.* and db.* files to rpz.warnet-ersa.net
+   2. option [1] and rewriting all domain lists to RPZ format [db.* files]
+   3. option [1,2] and incrementing serial at zone files [rpz.*]
+   4. option [1,2,3] and [rsync]ronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
 ENTER: [1|2|3|4] or [*] to QUIT 4
 
-4'th TASK option chosen
+4'st TASK option chosen
 CONTINUED to : ~eliminating duplicate entries between domain lists
                ~rewriting all domain lists to RPZ format [db.* files]
                ~incrementing serial zone files [rpz.*]
                ~[rsync]ronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
-Performing TASK based on 4'th option ...
+      WARNING: host rpz.warnet-ersa.net will REBOOT due to low memory
+               use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
+Performing task based on 4'th option ...
 
 [1'st] TASK:
 Eliminating duplicate entries between domain lists
