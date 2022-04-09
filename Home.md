@@ -187,11 +187,11 @@ FOUND:  11 complete
 all serial zones incremented to 2022040801
 
 [4'th] TASK:
-Create archive of RPZ dBase in rpz.warnet-ersa.net:/home/rpz-2022-04-08.tar.gz
-Find and remove old RPZ dBase archive in rpz.warnet-ersa.net:/home
-Syncronizing the latest RPZ dBase to rpz.warnet-ersa.net
-HOST: rpz.warnet-ersa.net scheduled for reboot at 20:03:12
-use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
+[INFO] archiving oldDB, save in root@rpz.warnet-ersa.net:/home/rpz-2022-04-09.tar.gz
+[INFO] find and remove old RPZ dBase archive in rpz.warnet-ersa.net:/home
+[INFO] syncronizing the latest RPZ dBase to rpz.warnet-ersa.net
+[INFO] host: rpz.warnet-ersa.net scheduled for reboot at 21:49:19
+[INFO] use 'shutdown -c' at host: rpz.warnet-ersa.net to abort
 
 TASK[s] based on 4'th options: DONE
 bye!

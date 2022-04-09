@@ -1,3 +1,10 @@
+### Check rsync and pigz installed at your BIND9-server
+```
+     ~$ apt policy pigz rsync
+
+     #IF not, install with
+     ~$ apt install -y pigz rsync
+```
 ### Change to Your BIND9-server FQDN or IP-address
 ```
     ~$ grep -n "rpz.warnet-ersa.net" *.sh
