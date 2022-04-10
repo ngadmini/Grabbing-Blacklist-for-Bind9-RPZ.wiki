@@ -19,7 +19,7 @@
     ~$ sed -i.bak "s/rpz.warnet-ersa.net/IP-address.of.your.bind9-server/" *.sh
 ```
 ### Change Your BIND9-server directory structure
-For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v2.2/gb4rpz-V2.2.tar.gz) to BIND9-server
+For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v4.2/gb4rpz-V4.2.tar.gz) to BIND9-server
 ```
     # on your linux desktop
     ~$ grep -n "INCLUDE" gb4rpz-V4.2/rpz.*
