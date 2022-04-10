@@ -31,7 +31,7 @@ For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file](
     ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files
-Depending on your preference, usually adjustments are made to the **named.cond and named.conf.local** associated with **Response Policy Zone**. Below is mine :
+Depending on your preference, usually adjustments are made to the **named.conf and named.conf.local** associated with **Response Policy Zone**. Below is mine :
 #### named.conf
 ```
 # This is the primary configuration file for the BIND DNS server named.
