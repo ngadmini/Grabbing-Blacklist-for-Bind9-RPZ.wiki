@@ -9,7 +9,7 @@
 ```
     ~$ grep -n "rpz.warnet-ersa.net" *.sh
     grab_cereal.sh:38:   HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
-    grab_http.sh:182:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
+    grab_http.sh:183:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
     grab_scp.sh:17:HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
 
     # use FQDN
