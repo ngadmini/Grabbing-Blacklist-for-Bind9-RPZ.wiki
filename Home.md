@@ -182,9 +182,9 @@ completed IN 0:7s
 
 
 [3'th] TASK:
-Incrementing serial of zone files (rpz.* files)
-FOUND:  11 complete
-all serial zones incremented to 2022040801
+[INFO] incrementing serial of zone files (rpz.* files)
+[INFO] found:  11 complete
+[INFO] all serial zones incremented to 2022040801
 
 [4'th] TASK:
 [INFO] archiving oldDB, save in root@rpz.warnet-ersa.net:/home/rpz-2022-04-09.tar.gz
