@@ -8,7 +8,6 @@
 - [Fitting Environment](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment)
   - [Check rsync and pigz installed at your BIND9-server](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#check-rsync-and-pigz-installed-at-your-bind9-server)
   - [Change to Your BIND9-server FQDN or IP-address](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-to-your-bind9-server-fqdn-or-ip-address)
-  - [Change to Your Current Local Time](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-to-your-current-local-time)
   - [Change Your BIND9-server directory structure](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-your-bind9-server-directory-structure)
   - [Change Your BIND9 Configuration Files](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-your-bind9-configuration-files)
     - [named.conf](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#namedconf)
