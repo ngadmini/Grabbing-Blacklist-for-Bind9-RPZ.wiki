@@ -9,7 +9,7 @@
 ```
     ~$ grep -n "rpz.warnet-ersa.net" *.sh
     grab_cereal.sh:38:   HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
-    grab_http.sh:178:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
+    grab_http.sh:182:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
     grab_scp.sh:17:HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
 
     # use FQDN
@@ -22,17 +22,13 @@
 For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v2.2/gb4rpz-V2.2.tar.gz) to BIND9-server
 ```
     # on your linux desktop
-    ~$ grep -n "INCLUDE" rpz.adultaa
+    ~$ grep -n "INCLUDE" gb4rpz-V4.2/rpz.*
     rpz.adultaa:15:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
+    ...
 
-    # jump to BIND9-server
-    ~$ mkdir /etc/bind/zones-rpz
-
-    # jump to your linux desktop
-    ~$ scp gb4rpz-V2.2/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
-
-    # jump to BIND9-server
-    ~$ ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/
+    ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
+    ~$ scp gb4rpz-V4.2/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
+    ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files
 Depending on your preference, usually adjustments are made to the **named.cond and named.conf.local** associated with **Response Policy Zone**. Below is mine :
