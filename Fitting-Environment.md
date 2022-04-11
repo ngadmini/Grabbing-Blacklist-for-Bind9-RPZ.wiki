@@ -7,27 +7,27 @@
 ```
 ### Change to Your BIND9-server FQDN or IP-address
 ```
-    ~$ grep -n "rpz.warnet-ersa.net" *.sh
+    ~$ grep -n 'HOST="rpz.warnet-ersa.net"' *.sh
     grab_cereal.sh:38:   HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
-    grab_http.sh:183:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
-    grab_scp.sh:17:HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
+    grab_http.sh:11:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
+    grab_scp.sh:17:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
 
     # use FQDN
-    ~$ sed -i.bak "s/rpz.warnet-ersa.net/your.bind9-server.example/" *.sh
+    ~$ sed -i.bak "s/HOST=\"rpz.warnet-ersa.net\"/HOST=\"your.bind9-server.example\"/" *.sh
 
     # OR use IP-address
-    ~$ sed -i.bak "s/rpz.warnet-ersa.net/IP-address.of.your.bind9-server/" *.sh
+    ~$ sed -i.bak "s/HOST=\"rpz.warnet-ersa.net\"/HOST=\"IP-address.of.your.bind9-server\"/" *.sh
 ```
 ### Change Your BIND9-server directory structure
-For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v4.2/gb4rpz-V4.2.tar.gz) to BIND9-server
+For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-V5.2.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v5.2/gb4rpz-V5.2.tar.gz) to BIND9-server.
 ```
     # on your linux desktop
-    ~$ grep -n "INCLUDE" gb4rpz-V4.2/rpz.*
+    ~$ grep -n "INCLUDE" gb4rpz-V5.2/rpz.*
     rpz.adultaa:15:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
     ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
-    ~$ scp gb4rpz-V4.2/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
+    ~$ scp gb4rpz-V5.2/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
     ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files

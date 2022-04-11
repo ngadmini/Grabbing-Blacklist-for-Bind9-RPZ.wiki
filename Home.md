@@ -8,7 +8,12 @@
 ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh 
 
 starting ...
-DATE: 2022-04-08        TIME: 19:55:00
+DATE: 2022-04-12        TIME: 02:20:35
+PREPARING TASK: Check script is firring by non-root privileges                  DONE
+PREPARING TASK: Check capability 'rpz.warnet-ersa.net' for passwordless ssh     DONE
+PREPARING TASK: Check programs dependecies on local host                        DONE
+PREPARING TASK: Check programs dependecies on 'rpz.warnet-ersa.net'             DONE
+PREPARING TASK: Check availability and properties of script-pack                DONE
 PREPARING TASK: Check the Remote Files isUP or isDOWN
       urls_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             isUP
       urls_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          isUP
@@ -41,14 +46,14 @@ PERFORMING TASK. Initiating CATEGORY of domains
    PUBLICITE: dsi.ut-capitole.fr/..?../publicite.tar.gz                         DONE
   REDIRECTOR: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
          VPN: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
-  initiating: adult ipv4 malware publicite redirector trust+ (6 CATEGORIES)     DONE
+  initiating: adult ipv4 malware publicite redirector trust+ (6 CATEGORIES)
 
 Processing TRUST+ CATEGORY with (2) additional remote file(s)
       grab_6: blocklistproject.github.io/..?../porn-nl.txt                      DONE
       grab_7: raw.githubusercontent.com/..?../db_trustpositif                   DONE
       fixing: bads, duplicates and false entries at TRUST+                      DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 825.644 entries.
+    acquired: 825.649 entries
 
 Processing ADULT CATEGORY with (3) additional remote file(s)
       grab_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             DONE
@@ -56,14 +61,14 @@ Processing ADULT CATEGORY with (3) additional remote file(s)
       grab_7: raw.githubusercontent.com/..?../db_trustpositif                   DONE
       fixing: bads, duplicates and false entries at ADULT                       DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 4.476.852 entries.
+    acquired: 4.506.889 entries.
 
 Processing REDIRECTOR CATEGORY with (2) additional remote file(s)
       grab_4: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
       grab_5: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
       fixing: bads, duplicates and false entries at REDIRECTOR                  DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 108.716 entries.
+    acquired: 108.723 entries.
 
 Processing PUBLICITE CATEGORY with (4) additional remote file(s)
       grab_8: pgl.yoyo.org/..?../serverlist.php?hostformat=nohtml               DONE
@@ -72,7 +77,7 @@ Processing PUBLICITE CATEGORY with (4) additional remote file(s)
      grab_11: s3.amazonaws.com/..?../simple_ad.txt                              DONE
       fixing: bads, duplicates and false entries at PUBLICITE                   DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 49.003 entries.
+    acquired: 49.218 entries.
 
 Processing MALWARE CATEGORY with (7) additional remote file(s)
      grab_12: raw.githubusercontent.com/..?../hostnames.txt                     DONE
@@ -84,33 +89,33 @@ Processing MALWARE CATEGORY with (7) additional remote file(s)
      grab_18: raw.githubusercontent.com/..?../malware                           DONE
       fixing: bads, duplicates and false entries at MALWARE                     DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 833.808 entries.
+    acquired: 834.694 entries.
 
 Processing IPV4 CATEGORY with (2) additional remote file(s)
      grab_19: raw.githubusercontent.com/..?../firehol_level3.netset             DONE
      grab_20: raw.githubusercontent.com/..?../malware.ip                        DONE
       fixing: bads, duplicates and false entries at IPV4                        DONE
-    acquired: 66.556 entries.
+    acquired: 66.941 entries.
 
 Acquired domains (6 CATEGORIES) in summary:
-       adult: 4.476.852 entries
-        ipv4:    66.556 entries
-     malware:   833.808 entries
-   publicite:    49.003 entries
-  redirector:   108.716 entries
-      trust+:   825.644 entries
-       TOTAL: 6.360.579 entries
+       adult: 4.506.889 entries
+        ipv4:    66.941 entries
+     malware:   834.694 entries
+   publicite:    49.218 entries
+  redirector:   108.723 entries
+      trust+:   825.649 entries
+       TOTAL: 6.392.114 entries
 
 SORT & PRUNE: sorting and pruning sub-domains if domains present                 DONE
 Acquired domains (6 CATEGORIES) after sorting and prunning:
-       adult: 4.463.289 entries
-        ipv4:    66.556 entries
-     malware:   528.187 entries
-   publicite:    48.612 entries
-  redirector:   108.715 entries
-      trust+:   764.422 entries
-       TOTAL: 5.979.781 entries
-completed IN 2:9s
+       adult: 4.493.329 entries
+        ipv4:    66.941 entries
+     malware:   529.076 entries
+   publicite:    48.827 entries
+  redirector:   108.722 entries
+      trust+:   764.427 entries
+       TOTAL: 6.011.322 entries
+completed IN 2:16s
 WARNING: there are still remaining duplicate entries between domain lists.
          consider continue to next TASK.
 
@@ -152,14 +157,14 @@ eliminating duplicate entries based on MALWARE
    STEP 0.5 = deduplicating redirector entries          DONE
 
 deduplicating domain lists (6 CATEGORIES) in summary:
-       adult: 4.463.289 entries
-        ipv4:    66.556 entries
-     malware:   484.846 entries
-   publicite:    48.334 entries
-  redirector:   107.126 entries
-      trust+:   758.205 entries
-       TOTAL: 5.928.356 entries
-completed IN 0:8s
+       adult: 4.493.329 entries
+        ipv4:    66.941 entries
+     malware:   485.709 entries
+   publicite:    48.549 entries
+  redirector:   107.133 entries
+      trust+:   758.169 entries
+       TOTAL: 5.959.830 entries
+completed IN 0:7s
 
 
 [2'nd] TASK:
@@ -171,26 +176,26 @@ adultaa adultab adultac adultad adultae adultaf ipv4 malware publicite redirecto
     rewriting ADULTAC to db.adultac       :  1.500.002 entries
     rewriting ADULTAD to db.adultad       :  1.500.002 entries
     rewriting ADULTAE to db.adultae       :  1.500.002 entries
-    rewriting ADULTAF to db.adultaf       :  1.426.580 entries
-    rewriting IPV4 to db.ipv4             :     67.047 entries
-    rewriting MALWARE to db.malware       :    969.694 entries
-    rewriting PUBLICITE to db.publicite   :     96.670 entries
-    rewriting REDIRECTOR to db.redirector :    214.254 entries
-    rewriting TRUST+ to db.trust+         :  1.516.412 entries
-                                    TOTAL : 11.790.667 entries
+    rewriting ADULTAF to db.adultaf       :  1.486.660 entries
+    rewriting IPV4 to db.ipv4             :     66.943 entries
+    rewriting MALWARE to db.malware       :    971.420 entries
+    rewriting PUBLICITE to db.publicite   :     97.100 entries
+    rewriting REDIRECTOR to db.redirector :    214.268 entries
+    rewriting TRUST+ to db.trust+         :  1.516.340 entries
+                                    TOTAL : 11.852.741 entries
 completed IN 0:7s
 
 
 [3'th] TASK:
 [INFO] incrementing serial of zone files (rpz.* files)
 [INFO] found:  11 complete
-[INFO] all serial zones incremented to 2022040801
+[INFO] all serial zones incremented to 2022041200
 
 [4'th] TASK:
 [INFO] archiving oldDB, save in root@rpz.warnet-ersa.net:/home/rpz-2022-04-09.tar.gz
 [INFO] find and remove old RPZ dBase archive in rpz.warnet-ersa.net:/home
 [INFO] syncronizing the latest RPZ dBase to rpz.warnet-ersa.net
-[INFO] host: rpz.warnet-ersa.net scheduled for reboot at 21:49:19
+[INFO] host: rpz.warnet-ersa.net scheduled for reboot at 02:29:55
 [INFO] use 'shutdown -c' at host: rpz.warnet-ersa.net to abort
 
 TASK[s] based on 4'th options: DONE
