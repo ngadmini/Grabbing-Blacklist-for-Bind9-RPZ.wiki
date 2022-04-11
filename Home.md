@@ -192,7 +192,7 @@ completed IN 0:7s
 [INFO] all serial zones incremented to 2022041200
 
 [4'th] TASK:
-[INFO] archiving oldDB, save in root@rpz.warnet-ersa.net:/home/rpz-2022-04-09.tar.gz
+[INFO] archiving oldDB, save in root@rpz.warnet-ersa.net:/home/rpz-2022-04-12.tar.gz
 [INFO] find and remove old RPZ dBase archive in rpz.warnet-ersa.net:/home
 [INFO] syncronizing the latest RPZ dBase to rpz.warnet-ersa.net
 [INFO] host: rpz.warnet-ersa.net scheduled for reboot at 02:29:55
