@@ -117,7 +117,7 @@ Acquired domains (6 CATEGORIES) after sorting and prunning:
        TOTAL: 6.011.322 entries
 completed IN 2:16s
 WARNING: there are still remaining duplicate entries between domain lists.
-         consider continue to next TASK.
+         consider continue to next TASKs.
 
 CHOOSE one of the following options :
    1. eliminating duplicate entries between domain lists
@@ -135,7 +135,7 @@ CONTINUED to : ~eliminating duplicate entries between domain lists
                use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
 Performing task based on 4'th options ...
 
-[1'st] TASK:
+[1'st] TASKs:
 Eliminating duplicate entries between domain lists
 FOUND 6 domain lists: adult ipv4 malware publicite redirector trust+
 
@@ -167,7 +167,7 @@ deduplicating domain lists (6 CATEGORIES) in summary:
 completed IN 0:7s
 
 
-[2'nd] TASK:
+[2'nd] TASKs:
 Splitting adult category to 750.000 lines/sub-category
 Rewriting all domain lists to RPZ format :
 adultaa adultab adultac adultad adultae adultaf ipv4 malware publicite redirector trust+
@@ -186,12 +186,12 @@ adultaa adultab adultac adultad adultae adultaf ipv4 malware publicite redirecto
 completed IN 0:7s
 
 
-[3'th] TASK:
+[3'th] TASKs:
 [INFO] incrementing serial of zone files (rpz.* files)
 [INFO] found:  11 complete
 [INFO] all serial zones incremented to 2022041200
 
-[4'th] TASK:
+[4'th] TASKs:
 [INFO] archiving oldDB, save in root@rpz.warnet-ersa.net:/home/rpz-2022-04-12.tar.gz
 [INFO] find and remove old RPZ dBase archive in rpz.warnet-ersa.net:/home
 [INFO] syncronizing the latest RPZ dBase to rpz.warnet-ersa.net
