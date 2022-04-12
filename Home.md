@@ -9,11 +9,11 @@ ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh
 
 starting ...
 DATE: 2022-04-12        TIME: 02:20:35
-PREPARING TASKs: Check script is firring by non-root privileges                  OK
-PREPARING TASKs: Check capability 'rpz.warnet-ersa.net' for passwordless ssh     OK
-PREPARING TASKs: Check programs dependency on local host                         OK
-PREPARING TASKs: Check programs dependency on 'rpz.warnet-ersa.net'              OK
-PREPARING TASKs: Check availability and property of script-pack                  OK
+PREPARING TASKs: Check script is firring by non-root privileges                 isOK
+PREPARING TASKs: Check capability 'rpz.warnet-ersa.net' for passwordless ssh    isOK
+PREPARING TASKs: Check programs dependency on local host                        isOK
+PREPARING TASKs: Check programs dependency on 'rpz.warnet-ersa.net'             isOK
+PREPARING TASKs: Check availability and property of script-pack                 isOK
 PREPARING TASKs: Check the Remote Files isUP or isDOWN
       urls_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             isUP
       urls_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          isUP
