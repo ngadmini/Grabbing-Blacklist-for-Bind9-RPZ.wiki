@@ -107,7 +107,7 @@ Acquired domains (6 CATEGORIES) in summary:
        TOTAL: 6.392.114 entries
 
 SORT & PRUNE: sorting and pruning sub-domains if domains present                 DONE
-Acquired domains (6 CATEGORIES) after sorting and prunning:
+Acquired domains (6 CATEGORIES) after sorting and pruning:
        adult: 4.493.329 entries
         ipv4:    66.941 entries
      malware:   529.076 entries
