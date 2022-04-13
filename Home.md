@@ -11,10 +11,10 @@ starting ...
 DATE: 2022-04-12        TIME: 02:20:35
 PREPARING TASKs: Check script is firring by non-root privileges                 isOK
 PREPARING TASKs: Check capability 'rpz.warnet-ersa.net' for passwordless ssh    isOK
-PREPARING TASKs: Check programs dependency on local host                        isOK
-PREPARING TASKs: Check programs dependency on 'rpz.warnet-ersa.net'             isOK
+PREPARING TASKs: Check required packages on local host                          isOK
+PREPARING TASKs: Check required packages on remote host: rpz.warnet-ersa.net    isOK
 PREPARING TASKs: Check availability and property of script-pack                 isOK
-PREPARING TASKs: Check the Remote Files isUP or isDOWN
+PREPARING TASKs: Check the remote files isUP or isDOWN
       urls_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             isUP
       urls_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          isUP
       urls_2: dsi.ut-capitole.fr/..?../phishing.tar.gz                          isUP
