@@ -7,8 +7,8 @@
 ```
 ### Change to Your BIND9-server FQDN or IP-address
 ```
-    ~$ grep -n "rpz.warnet-ersa.net" *.sh
-    grab_cereal.sh:38:   HOST="rpz.warnet-ersa.net"   # fqdn or ip-address
+    ~$ grep -n 'rpz.warnet-ersa.net' *.sh
+    grab_cereal.sh:15:HOST="rad.warnet-ersa.net"      # fqdn or ip-address
     grab_http.sh:11:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
     grab_scp.sh:17:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
 
