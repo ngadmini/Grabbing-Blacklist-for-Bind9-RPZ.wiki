@@ -106,9 +106,9 @@ Acquired domains (6 CATEGORIES) in summary:
       trust+:   825.649 entries
        TOTAL: 6.392.114 entries
 
-SORT & PRUNE: sorting and pruning sub-domains if domains present                 DONE
+PRUNING: sub-domains if domains present and sub-nets in CIDR                    DONE
        adult: 4.493.329 entries
-        ipv4:    66.941 entries
+        ipv4:    55.160 entries
      malware:   529.076 entries
    publicite:    48.827 entries
   redirector:   108.722 entries
@@ -157,7 +157,7 @@ eliminating duplicate entries based on MALWARE
 
 deduplicating domain lists (6 CATEGORIES) in summary:
        adult: 4.493.329 entries
-        ipv4:    66.941 entries
+        ipv4:    55.160 entries
      malware:   485.709 entries
    publicite:    48.549 entries
   redirector:   107.133 entries
@@ -176,7 +176,7 @@ adultaa adultab adultac adultad adultae adultaf ipv4 malware publicite redirecto
     rewriting ADULTAD to db.adultad       :  1.500.002 entries
     rewriting ADULTAE to db.adultae       :  1.500.002 entries
     rewriting ADULTAF to db.adultaf       :  1.486.660 entries
-    rewriting IPV4 to db.ipv4             :     66.943 entries
+    rewriting IPV4 to db.ipv4             :     55.162 entries
     rewriting MALWARE to db.malware       :    971.420 entries
     rewriting PUBLICITE to db.publicite   :     97.100 entries
     rewriting REDIRECTOR to db.redirector :    214.268 entries
