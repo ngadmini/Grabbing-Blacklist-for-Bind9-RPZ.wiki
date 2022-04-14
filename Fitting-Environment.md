@@ -25,7 +25,7 @@ For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (
     ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
-    ~$ scp gb4rpz-V6.2/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
+    ~$ scp gb4rpz-V6.2/zones-rpz/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
     ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files
