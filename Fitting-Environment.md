@@ -8,7 +8,7 @@
 ### Change to Your BIND9-server FQDN or IP-address
 ```
     ~$ grep -n "HOST=" *.sh
-    grab_lib.sh:15:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
+    grab_lib.sh:16:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
 
     # use FQDN
     ~$ sed -i.bak "s/rpz.warnet-ersa.net/your.bind9-server.example/" grab_lib.sh
