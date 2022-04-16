@@ -9,9 +9,10 @@ ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh
 
 Starting grab_http.sh ... DATE: 2022-04-14 TIME: 22:38:04
 PREPARING TASKs: Check script is firring by non-root privileges                 isOK
-PREPARING TASKs: Check capability 'rpz.warnet-ersa.net' for passwordless ssh    isOK
+PREPARING TASKs: Check availability bind9-server: 'rpz.warnet-ersa.net'         isOK
+PREPARING TASKs: Check bind9-server: rpz.warnet-ersa.net for passwordless ssh   isOK
+PREPARING TASKs: Check required packages on bind9-server: rpz.warnet-ersa.net   isOK
 PREPARING TASKs: Check required packages on local host                          isOK
-PREPARING TASKs: Check required packages on remote host: rpz.warnet-ersa.net    isOK
 PREPARING TASKs: Check availability and property of script-pack                 isOK
 PREPARING TASKs: Check the remote files isUP or isDOWN
       urls_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             isUP
