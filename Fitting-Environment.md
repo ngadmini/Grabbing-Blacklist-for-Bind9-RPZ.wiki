@@ -6,14 +6,7 @@
      ~$ sudo apt install -y curl, dos2unix, faketime, rsync, libnet-netmask-perl
 
 ```
-### Check rsync and pigz installed at your BIND9-server
-```
-     ~$ apt policy pigz rsync
-
-     #IF not, install with
-     ~$ apt install -y pigz rsync
-```
-### Change to Your BIND9-server FQDN or IP-address
+### And, change to Your BIND9-server FQDN or IP-address
 ```
     ~$ grep -n "HOST=" *.sh
     grab_lib.sh:16:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
@@ -23,6 +16,13 @@
 
     # OR use IP-address
     ~$ sed -i.bak "s/rpz.warnet-ersa.net/IP-address.of.your.bind9-server/" grab_lib.sh
+```
+### Check rsync and pigz installed at your BIND9-server
+```
+     ~$ apt policy pigz rsync
+
+     #IF not, install with
+     ~$ apt install -y pigz rsync
 ```
 ### Change Your BIND9-server directory structure
 For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-V6.2.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v6.2/gb4rpz-V6.2.tar.gz) to BIND9-server.
