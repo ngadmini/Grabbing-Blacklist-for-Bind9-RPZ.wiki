@@ -6,6 +6,7 @@
   - [Create SSH Key](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH#create-ssh-key)
   - [Export SSH Key](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH#export-ssh-key)
 - [Fitting Environment](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment)
+  - [At your linux desktop workstation, check require package](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#at-your-linux-desktop-workstation,-check-require-package)
   - [Check rsync and pigz installed at your BIND9-server](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#check-rsync-and-pigz-installed-at-your-bind9-server)
   - [Change to Your BIND9-server FQDN or IP-address](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-to-your-bind9-server-fqdn-or-ip-address)
   - [Change Your BIND9-server directory structure](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#change-your-bind9-server-directory-structure)
