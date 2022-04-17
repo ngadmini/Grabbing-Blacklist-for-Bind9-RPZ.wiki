@@ -6,7 +6,7 @@
      ~$ sudo apt install -y curl, dos2unix, faketime, rsync, libnet-netmask-perl
 
 ```
-### And, change to Your BIND9-server FQDN or IP-address
+### And, change grab_lib.sh to Your BIND9-server FQDN or IP-address
 ```
     ~$ grep -n "HOST=" *.sh
     grab_lib.sh:16:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
