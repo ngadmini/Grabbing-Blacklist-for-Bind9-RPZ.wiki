@@ -1,9 +1,9 @@
 ### At your linux desktop workstation, check require package
 ```
-     ~$ sudo apt policy curl, dos2unix, faketime, rsync, libnet-netmask-perl
+     ~$ sudo apt policy curl dos2unix faketime rsync libnet-netmask-perl
 
      #IF not, install with
-     ~$ sudo apt install -y curl, dos2unix, faketime, rsync, libnet-netmask-perl
+     ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
 
 ```
 ### And, change grab_lib.sh to Your BIND9-server FQDN or IP-address
