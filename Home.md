@@ -140,19 +140,19 @@ Starting grab_dedup.sh ... DATE: 2022-04-14 TIME: 22:40:36
 eliminating duplicate entries based on IPV4             do nothing
 eliminating duplicate entries based on REDIRECTOR       do nothing
 eliminating duplicate entries based on ADULT
-   STEP 0.2 = deduplicating malware entries             DONE
-   STEP 0.3 = deduplicating publicite entries           DONE
-   STEP 0.4 = deduplicating redirector entries          DONE
-   STEP 0.5 = deduplicating trust+ entries              DONE
+   STEP 1.2 = deduplicating malware entries             DONE
+   STEP 1.3 = deduplicating publicite entries           DONE
+   STEP 1.4 = deduplicating redirector entries          DONE
+   STEP 1.5 = deduplicating trust+ entries              DONE
 eliminating duplicate entries based on PUBLICITE
-   STEP 0.2 = deduplicating malware entries             DONE
-   STEP 0.4 = deduplicating redirector entries          DONE
-   STEP 0.5 = deduplicating trust+ entries              DONE
+   STEP 2.2 = deduplicating malware entries             DONE
+   STEP 2.4 = deduplicating redirector entries          DONE
+   STEP 2.5 = deduplicating trust+ entries              DONE
 eliminating duplicate entries based on TRUST+
-   STEP 0.3 = deduplicating publicite entries           DONE
-   STEP 0.4 = deduplicating redirector entries          DONE
+   STEP 3.3 = deduplicating publicite entries           DONE
+   STEP 3.4 = deduplicating redirector entries          DONE
 eliminating duplicate entries based on MALWARE
-   STEP 0.5 = deduplicating redirector entries          DONE
+   STEP 4.4 = deduplicating redirector entries          DONE
 
 deduplicating domain lists (6 CATEGORIES) in summary:
        adult: 4.505.463 entries
