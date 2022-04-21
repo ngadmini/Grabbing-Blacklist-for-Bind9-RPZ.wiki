@@ -1,4 +1,4 @@
-<h1 align="center">wellcom unofficial wiki</h1>
+<h1 align="center">wellcom to unofficial wiki</h1>
 
 ## The Output Display
 ```shell
