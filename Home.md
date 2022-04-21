@@ -144,15 +144,15 @@ eliminating duplicate entries based on ADULT
    STEP 1.3 = deduplicating publicite entries           DONE
    STEP 1.4 = deduplicating redirector entries          DONE
    STEP 1.5 = deduplicating trust+ entries              DONE
-eliminating duplicate entries based on PUBLICITE
-   STEP 2.2 = deduplicating malware entries             DONE
+eliminating duplicate entries based on MALWARE
+   STEP 2.3 = deduplicating publicite entries           DONE
    STEP 2.4 = deduplicating redirector entries          DONE
    STEP 2.5 = deduplicating trust+ entries              DONE
-eliminating duplicate entries based on TRUST+
-   STEP 3.3 = deduplicating publicite entries           DONE
+eliminating duplicate entries based on PUBLICITE
    STEP 3.4 = deduplicating redirector entries          DONE
-eliminating duplicate entries based on MALWARE
-   STEP 4.4 = deduplicating redirector entries          DONE
+   STEP 3.5 = deduplicating trust+ entries              DONE
+eliminating duplicate entries based on REDIRECTOR
+   STEP 4.5 = deduplicating trust+ entries              DONE
 
 deduplicating domain lists (6 CATEGORIES) in summary:
        adult: 4.505.463 entries
