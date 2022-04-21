@@ -6,16 +6,24 @@
      ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
 
 ```
-### And, change grab_lib.sh to Your BIND9-server FQDN or IP-address
+### Modify grab_lib.sh to Your BIND9-server environment
 ```
     ~$ grep -n "HOST=" *.sh
     grab_lib.sh:16:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
 
-    # use FQDN
+    # change to use FQDN
     ~$ sed -i.bak "s/rpz.warnet-ersa.net/your.bind9-server.example/" grab_lib.sh
 
     # OR use IP-address
     ~$ sed -i.bak "s/rpz.warnet-ersa.net/IP-address.of.your.bind9-server/" grab_lib.sh
+
+    # modify to your POLICY if you have other
+    ~$ grep -n '\sCNAME\s\.' grab_lib.sh
+    223:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
+    229:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
+
+    # change to your redirect page (OR ip-address), ie. foo.redirect.page
+    ~$ sed -i "s/\sCNAME\s\./ CNAME foo.redirect.page/g" grab_lib.sh
 ```
 ### Check rsync and pigz installed at your BIND9-server
 ```

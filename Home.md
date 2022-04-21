@@ -1,8 +1,4 @@
-## Welcome to the Grabbing Blacklist for Bind9 RPZ wiki!
-> <b>This is the un-official wiki</b><br>
->You are wellcom to update it's content and add new pages to make it great and useful.<br>
->If you have contributed, feel free to add your details below:
-
+<h1 align="center">wellcom unofficial wiki</h1>
 ## The Output Display
 ```shell
 ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh 
