@@ -138,7 +138,7 @@ Starting grab_dedup.sh ... DATE: 2022-04-14 TIME: 22:40:36
 [INFO] FOUND 6 domain lists: adult ipv4 malware publicite redirector trust+
 
 eliminating duplicate entries based on IPV4             do nothing
-eliminating duplicate entries based on REDIRECTOR       do nothing
+eliminating duplicate entries based on TRUST+           do nothing
 eliminating duplicate entries based on ADULT
    STEP 1.2 = deduplicating malware entries             DONE
    STEP 1.3 = deduplicating publicite entries           DONE
