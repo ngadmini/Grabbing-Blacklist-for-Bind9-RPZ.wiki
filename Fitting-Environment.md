@@ -1,5 +1,5 @@
 ### At your linux desktop workstation, check require package
-```
+```shell
      ~$ sudo apt policy curl dos2unix faketime rsync libnet-netmask-perl
 
      #IF not, install with
@@ -7,7 +7,7 @@
 
 ```
 ### Modify grab_lib.sh to Your BIND9-server environment
-```
+```shell
     ~$ grep -n "HOST=" *.sh
     grab_lib.sh:16:HOST="rpz.warnet-ersa.net"      # fqdn or ip-address
 
@@ -18,15 +18,19 @@
     ~$ sed -i.bak "s/rpz.warnet-ersa.net/IP-address.of.your.bind9-server/" grab_lib.sh
 
     # modify to your POLICY if you have other
+    #    change to your redirect page (OR ip-address), ie. foo.redirect.page
     ~$ grep -n '\sCNAME\s\.' grab_lib.sh
     224:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
     230:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
-
-    # change to your redirect page (OR ip-address), ie. foo.redirect.page
     ~$ sed -i "s/\sCNAME\s\./ CNAME foo.redirect.page/g" grab_lib.sh
+
+    # you can change to 'rndc reload' by modify line :
+    ~$ sed -i.bak '160,162s/./#&/' grab_lib.sh
+    ~$ sed -i '166s/^.*$/\t\t\t\tprintf "Reload BIND9-server:%s\n" "$HOST"/' grab_lib.sh
+    ~$ sed -i '167s/^.*$/\t\t\t\tssh root@"$HOST" "rndc reload"/' grab_lib.sh
 ```
 ### Check rsync and pigz installed at your BIND9-server
-```
+```shell
      ~$ apt policy pigz rsync
 
      #IF not, install with
@@ -34,7 +38,7 @@
 ```
 ### Change Your BIND9-server directory structure
 For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-V6.2.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v6.2/gb4rpz-V6.2.tar.gz) to BIND9-server.
-```
+```shell
     # on your linux desktop
     ~$ grep -n "INCLUDE" gb4rpz-V6.2/zones-rpz/rpz.*
     gb4rpz-V6.2/zones-rpz/rpz.adultaa:16:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
@@ -47,7 +51,7 @@ For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (
 ### Change Your BIND9 Configuration Files
 Depending on your preference, usually adjustments are made to the **named.conf and named.conf.local** associated with **Response Policy Zone**. Below is mine :
 #### named.conf
-```
+```shell
 # This is the primary configuration file for the BIND DNS server named.
 #
 # Please read /usr/share/doc/bind9/README.Debian.gz for information on the 
@@ -67,7 +71,7 @@ controls { inet 127.0.0.1 port 953 allow { 127.0.0.1; } keys { rndc-key; }; };
 server ::/0 { bogus yes; };
 ```
 #### named.conf.local
-```
+```shell
 # Do any local configuration here
 # Consider adding the 1918 zones here, if they are not used in your organization
 
@@ -107,7 +111,7 @@ view "untrusted" chaos {
    };
 ```
 #### named.conf.trusted-zones
-```
+```shell
 # file name = named.conf.trusted-zones
 #
 zone "adultaa.domain" {type master;check-names ignore;file "/etc/bind/rpz.adultaa";};
