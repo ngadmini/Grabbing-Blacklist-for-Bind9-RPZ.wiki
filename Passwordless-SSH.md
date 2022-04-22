@@ -1,8 +1,11 @@
 ## Pointers
+```shell
     ~$ grep -n "alias\s\(_ssh\|_rsync\)" grab_lib.sh
     13:alias _ssh="ssh -q -T -c aes128-ctr -o Compression=no -x"
     14:alias _rsync="rsync -rtxX -e 'ssh -q -T -c aes128-ctr -o Compression=no -x'"
+```
 ## Create SSH Key
+```shell
     Execute ssh-keygen
     Hit enter at every questions
     It's create two files, id_rsa and id_rsa.pub in dir ~/.ssh/
@@ -29,5 +32,8 @@
     |         +o.    =|
     |        E ++.  ==|
     +----[SHA256]-----+
+```
 ## Export SSH Key
+```shell
     ~$ ssh-copy-id -i ~/.ssh/id_rsa.pub root@your.bind9-server.example
+```
