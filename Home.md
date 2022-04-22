@@ -1,4 +1,5 @@
 <h1 align="center">wellcom to unofficial wiki</h1>
+
 we use nano editor with the following profile in ~/.nanorc:
 ```shell
 ngadimin@Q4OS:~/Documents/rpz_workdir$ less ~/.nanorc
