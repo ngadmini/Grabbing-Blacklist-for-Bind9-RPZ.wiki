@@ -25,9 +25,16 @@
     ~$ sed -i "s/\sCNAME\s\./ CNAME foo.redirect.page/g" grab_lib.sh
 
     # you can change to 'rndc reload' by modify line :
-    ~$ sed -i.bak '160,162s/./#&/' grab_lib.sh
-    ~$ sed -i '166s/^.*$/\t\t\t\tprintf "Reload BIND9-server:%s\n" "$HOST"/' grab_lib.sh
-    ~$ sed -i '167s/^.*$/\t\t\t\tssh root@"$HOST" "rndc reload"/' grab_lib.sh
+    # comment IN line: 169-171
+    ~$ grep -n '\(fake\|shutdown\)' grab_lib.sh
+    ~$ sed -i.bak '169,171s/./#&/' grab_lib.sh
+
+    # comment OUT line: 175-176
+    ~$ grep -ne '[rR]eload' grab_lib.sh
+    175:      #printf "Reload BIND9-server:%s\n" "$HOST"
+    176:      #ssh root@"$HOST" "rndc reload"
+    ~$ sed -i '175s/^.*$/      printf "Reload BIND9-server:%s\n" "$HOST"/' grab_lib.sh
+    ~$ sed -i '176s/^.*$/      ssh root@"$HOST" "rndc reload"/' grab_lib.sh
 ```
 ### Check rsync and pigz installed at your BIND9-server
 ```shell
