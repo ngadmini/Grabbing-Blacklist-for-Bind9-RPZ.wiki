@@ -165,7 +165,6 @@ eliminating duplicate entries based on ADULT
    STEP 1.3 = deduplicating publicite entries           DONE
    STEP 1.4 = deduplicating redirector entries          DONE
    STEP 1.5 = deduplicating trust+ entries              DONE
-
 eliminating duplicate entries based on IPV4             do nothing
 eliminating duplicate entries based on MALWARE
    STEP 2.3 = deduplicating publicite entries           DONE
