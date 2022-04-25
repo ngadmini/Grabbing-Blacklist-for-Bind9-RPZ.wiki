@@ -57,7 +57,7 @@ Processing TRUST+ CATEGORY with (2) additional remote file(s)
       grab_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          DONE
       grab_7: raw.githubusercontent.com/..?../db_trustpositif.txt               DONE
      grab_21: raw.githubusercontent.com/..?../domains.original                  DONE
-       throw: ipv4 and porn domains in domains.original to IPV4 and ADULT       DONE
+       throw: porn domains into ADULT CATEGORY                                  DONE
       fixing: bads, duplicates and false entries at TRUST+                      DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 711.524 entries.
