@@ -20,21 +20,21 @@
     # modify to your POLICY if you have other
     #    change to your redirect page (OR ip-address), ie. foo.redirect.page
     ~$ grep -n '\sCNAME\s\.' grab_lib.sh
-    232:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
-    238:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
+    233:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
+    239:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
     ~$ sed -i "s/\sCNAME\s\./ CNAME foo.redirect.page/g" grab_lib.sh
 
     # you can change to 'rndc reload' by modify line :
-    # comment IN line: 166-168
+    # comment IN line: 167-169
     ~$ grep -n '\(fake\|shutdown\)' grab_lib.sh | grep 16
-    ~$ sed -i.bak '166,168s/./#&/' grab_lib.sh
+    ~$ sed -i.bak '167,169s/./#&/' grab_lib.sh
 
-    # comment OUT line: 172-173
+    # comment OUT line: 173-174
     ~$ grep -ne '[rR]eload' grab_lib.sh
-    172:      #printf "Reload BIND9-server:%s\n" "$HOST"
-    173:      #ssh root@"$HOST" "rndc reload"
-    ~$ sed -i '172s/^.*$/      printf "Reload BIND9-server:%s\n" "$HOST"/' grab_lib.sh
-    ~$ sed -i '173s/^.*$/      ssh root@"$HOST" "rndc reload"/' grab_lib.sh
+    173:      #printf "Reload BIND9-server:%s\n" "$HOST"
+    174:      #ssh root@"$HOST" "rndc reload"
+    ~$ sed -i '173s/^.*$/      printf "Reload BIND9-server:%s\n" "$HOST"/' grab_lib.sh
+    ~$ sed -i '174s/^.*$/      ssh root@"$HOST" "rndc reload"/' grab_lib.sh
 ```
 ### Check rsync and pigz installed at your BIND9-server
 ```shell
