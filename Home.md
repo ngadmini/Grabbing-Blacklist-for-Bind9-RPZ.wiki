@@ -113,7 +113,7 @@ Acquired domains (6 CATEGORIES) in summary:
       trust+:   711.524 entries
        TOTAL: 6.637.761 entries
 
-PRUNING: sub-domains if domains present and sub-nets into CIDR blocks if any
+PRUNING: sub-domains if parent-domains present and sub-nets into CIDR blocks if any
        adult: 4.751.766 entries
         ipv4:   133.385 entries
      malware:   523.363 entries
