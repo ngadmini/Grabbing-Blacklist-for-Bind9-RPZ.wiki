@@ -53,7 +53,7 @@ PERFORMING TASKs: Initiating CATEGORY of domains
          VPN: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
   initiating: adult ipv4 malware publicite redirector trust+ (6 CATEGORIES)
 
-Processing TRUST+ CATEGORY with (2) additional remote file(s)
+Processing TRUST+ CATEGORY with (3) additional remote file(s)
       grab_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          DONE
       grab_7: raw.githubusercontent.com/..?../db_trustpositif.txt               DONE
      grab_21: raw.githubusercontent.com/..?../domains.original                  DONE
@@ -78,6 +78,7 @@ Processing REDIRECTOR CATEGORY with (2) additional remote file(s)
     acquired: 108.744 entries.
 
 Processing PUBLICITE CATEGORY with (4) additional remote file(s)
+      grab_3: dsi.ut-capitole.fr/..?../publicite.tar.gz                         DONE
       grab_8: pgl.yoyo.org/..?../serverlist.php?hostformat=nohtml               DONE
       grab_9: v.firebog.net/..?../Easylist.txt                                  DONE
      grab_10: v.firebog.net/..?../AdguardDNS.txt                                DONE
