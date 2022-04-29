@@ -77,7 +77,7 @@ Processing REDIRECTOR CATEGORY with (2) additional remote file(s)
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 108.744 entries.
 
-Processing PUBLICITE CATEGORY with (4) additional remote file(s)
+Processing PUBLICITE CATEGORY with (5) additional remote file(s)
       grab_3: dsi.ut-capitole.fr/..?../publicite.tar.gz                         DONE
       grab_8: pgl.yoyo.org/..?../serverlist.php?hostformat=nohtml               DONE
       grab_9: v.firebog.net/..?../Easylist.txt                                  DONE
