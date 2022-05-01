@@ -9,16 +9,17 @@
 ### Modify grab_cnf to Your BIND9-server environment
 there are three variable you have to change
 ```shell
-   HOST=rpz.warnet-ersa.net   # host in fqdn or ip-address
-   RELOAD=no                  # set yes for 'rndc reload' or no to 'reboot'
+   HOST=rpz.warnet-ersa.net   # specify in fqdn or ip-address
+   RELOAD=no                  # set 'yes' to run <rndc reload>  or 'no' to <reboot>
+                              # Remote Name Daemon Control (rndc)
    LC_NUMERIC=id_ID.UTF-8     # set to your locale country numeric
 ```
 ### modify grab_lib to your RPZ-policy if you have other
 ```shell
     # change to your redirect page (OR ip-address), ie. foo.redirect.page
     ~$ grep -n '\sCNAME\s\.' grab_lib
-    212:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
-    218:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
+    222:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
+    228:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
     ~$ sed -i "s/\sCNAME\s\./ CNAME foo.redirect.page/g" grab_lib
 ```
 ### Check rsync and pigz installed at your BIND9-server
