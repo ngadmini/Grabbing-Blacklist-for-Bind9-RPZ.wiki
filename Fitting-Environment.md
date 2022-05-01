@@ -7,7 +7,7 @@
      ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
 ```
 ### Modify grab_cnf to Your BIND9-server environment
-there are three variable you have to change
+there are three variable you have to change. do not leave one of the following variables undefined. script will use the default variable if one the following are not determined
 ```shell
    HOST=rpz.warnet-ersa.net   # specify in fqdn or ip-address
    RELOAD=no                  # set 'yes' to run <rndc reload>  or 'no' to <reboot>
