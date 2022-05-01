@@ -1,43 +1,23 @@
 ### At your linux desktop workstation, check require package
 ```shell
+     #package required
      ~$ sudo apt policy curl dos2unix faketime rsync libnet-netmask-perl
 
      #IF not, install with
      ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
-
 ```
-### Modify grab_lib to Your BIND9-server environment
+### Modify grab_cnf to Your BIND9-server environment
+### modify grab_lib to your RPZ-policy if you have other
 ```shell
-    ~$ grep -n "HOST=" grab_lib
-    grab_lib:17:HOST="rpz.warnet-ersa.net"      # CHANGE to fqdn or ip-address of your BIND9-server
-
-    # change to use FQDN
-    ~$ sed -i.bak "s/rpz.warnet-ersa.net/your.bind9-server.example/" grab_lib
-
-    # OR use IP-address
-    ~$ sed -i.bak "s/rpz.warnet-ersa.net/IP-address.of.your.bind9-server/" grab_lib
-
-    # modify to your POLICY if you have other
-    #    change to your redirect page (OR ip-address), ie. foo.redirect.page
+    # change to your redirect page (OR ip-address), ie. foo.redirect.page
     ~$ grep -n '\sCNAME\s\.' grab_lib
-    227:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
-    233:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
+    212:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
+    218:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
     ~$ sed -i "s/\sCNAME\s\./ CNAME foo.redirect.page/g" grab_lib
-
-    # you can change to 'rndc reload' by modify line :
-    # comment IN line: 165-167
-    ~$ grep -n '\(fake\|shutdown\)' grab_lib | grep 16
-    ~$ sed -i.bak '165,167s/./#&/' grab_lib
-
-    # comment OUT line: 171-172
-    ~$ grep -ne '[rR]eload' grab_lib
-    171:      #printf "Reload BIND9-server:%s\n" "$HOST"
-    172:      #ssh root@"$HOST" "rndc reload"
-    ~$ sed -i '171s/^.*$/      printf "Reload BIND9-server:%s\\n" "$HOST"/' grab_lib
-    ~$ sed -i '172s/^.*$/      ssh root@"$HOST" "rndc reload"/' grab_lib
 ```
 ### Check rsync and pigz installed at your BIND9-server
 ```shell
+     #package required
      ~$ apt policy pigz rsync
 
      #IF not, install with
