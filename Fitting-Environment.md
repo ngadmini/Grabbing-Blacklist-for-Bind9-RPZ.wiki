@@ -106,6 +106,8 @@ view "untrusted" chaos {
 #### named.conf.trusted-zones
 ```shell
 # file name = named.conf.trusted-zones
+#    pay attention to path of rpz.* files. it's a sym-link reffer to /etc/bind9/zones-{rpz,conf}/rpz.*
+#    create sym-link first and check it's with 'ls -lah | grep rpz'
 #
 zone "adultaa.domain" {type master;check-names ignore;file "/etc/bind/rpz.adultaa";};
 zone "adultab.domain" {type master;check-names ignore;file "/etc/bind/rpz.adultab";};
