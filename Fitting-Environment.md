@@ -34,12 +34,12 @@ there are three variable you have to change
 For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v6.3.tar.gz)](https://objects.githubusercontent.com/github-production-release-asset-2e65be/471274079/c4ab37e0-eda6-4de8-bebc-5c8a839fa995?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20220501%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220501T163359Z&X-Amz-Expires=300&X-Amz-Signature=a17a82a294af4826aae8d951919a24a978037f1f9bab407d85c30795ba33f14a&X-Amz-SignedHeaders=host&actor_id=0&key_id=0&repo_id=471274079&response-content-disposition=attachment%3B%20filename%3Dgb4rpz-v6.3.tar.gz&response-content-type=application%2Foctet-stream) to BIND9-server.
 ```shell
     # on your linux desktop
-    ~$ grep -n "INCLUDE" v6.3/zones-rpz/rpz.*
-    v6.3/zones-rpz/rpz.adultaa:16:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
+    ~$ grep -n "INCLUDE" v6.3/rpz.*
+    v6.3/rpz.adultaa:16:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
     ... sliced ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
-    ~$ scp v6.3/zones-rpz/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
+    ~$ scp v6.3/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
     ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files
