@@ -7,6 +7,12 @@
      ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
 ```
 ### Modify grab_cnf to Your BIND9-server environment
+there are three variable you have to change
+```shell
+   HOST=rpz.warnet-ersa.net   # host in fqdn or ip-address
+   RELOAD=no                  # set yes for 'rndc reload' or no to 'reboot'
+   LC_NUMERIC=id_ID.UTF-8     # set to your locale country numeric
+```
 ### modify grab_lib to your RPZ-policy if you have other
 ```shell
     # change to your redirect page (OR ip-address), ie. foo.redirect.page
