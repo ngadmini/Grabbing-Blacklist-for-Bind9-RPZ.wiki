@@ -131,7 +131,7 @@ CHOOSE one of the following options :
    1. eliminating duplicate entries between domain lists
    2. option [1] and rewriting all domain lists to RPZ format [db.* files]
    3. options [1,2] and incrementing serial at zone files [rpz.*]
-   4. options [1,2,3] and [rsync]ronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
+   4. options [1,2,3] and syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
    *. other than above to QUIT
 ENTER: [1|2|3|4|*]              4
 
@@ -139,7 +139,7 @@ ENTER: [1|2|3|4|*]              4
 CONTINUED to : ~eliminating duplicate entries between domain lists
                ~rewriting all domain lists to RPZ format [db.* files]
                ~incrementing serial zone files [rpz.*]
-               ~[rsync]ronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
+               ~syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
       WARNING: host rpz.warnet-ersa.net will REBOOT due to low memory
                use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
 Performing task based on 4'th options ...
