@@ -199,7 +199,7 @@ adultaa adultab adultac adultad adultae adultaf adultag ipv4 malware publicite r
 
 
 [3'th] TASKs:
-Starting grab_cereal.sh ... DATE: 2022-04-26% TIME: 00:52:46
+Starting grab_cereal.sh ... DATE: 2022-04-26 TIME: 00:52:46
 [INFO] Incrementing serial of zone files (rpz.* files)
 [INFO] FOUND:   12 complete
 [INFO] ALL serial zones incremented to 2022042602
