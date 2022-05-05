@@ -87,7 +87,8 @@ Processing PUBLICITE CATEGORY with (5) additional remote file(s)
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 49.868 entries.
 
-Processing MALWARE CATEGORY with (7) additional remote file(s)
+Processing MALWARE CATEGORY with (8) additional remote file(s)
+      grab_2: dsi.ut-capitole.fr/..?../phishing.tar.gz                          DONE
      grab_12: raw.githubusercontent.com/..?../hostnames.txt                     DONE
      grab_13: urlhaus.abuse.ch/..?../rpz                                        DONE
      grab_14: v.firebog.net/..?../Prigent-Malware.txt                           DONE
