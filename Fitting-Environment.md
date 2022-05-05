@@ -15,12 +15,15 @@ there are three variable you have to change. do not leave one of the following v
    LC_NUMERIC=id_ID.UTF-8     # set to your locale country numeric
 ```
 ### modify grab_lib to your RPZ-policy if you have other
+you can change line number 220 and 226 to your RPZ-policy triggers and local-data actions. for example, if you have local-data explanation.example.com 
 ```shell
-    # change to your redirect page (OR ip-address), ie. foo.redirect.page
     ~$ grep -n '\sCNAME\s\.' grab_lib
     220:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
     226:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
-    ~$ sed -i "s/\sCNAME\s\./ CNAME foo.redirect.page/g" grab_lib
+    # change to your redirect page ie. explanation.example.com as a local-data action
+    ~$ sed -i "s/\sCNAME\s\./ CNAME explanation.example.com./g" grab_lib
+    # OR CHANGE to your redirect page ie. 192.168.0.1 as a local-data action
+    ~$ sed -i "s/\sCNAME\s\./ A 192.168.0.1/g" grab_lib
 ```
 ### Check rsync and pigz installed at your BIND9-server
 ```shell
