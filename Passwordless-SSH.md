@@ -1,8 +1,8 @@
 ## Pointers
 ```shell
     ~$ grep -n "alias\s\(_ssh\|_rsync\)" grab_lib
-    10:alias _ssh="ssh -q -T -c aes128-ctr -o Compression=no -x"
-    11:alias _rsync="rsync -rtxX -e 'ssh -q -T -c aes128-ctr -o Compression=no -x'"
+    11:alias _ssh="ssh -q -T -c aes128-ctr -o Compression=no -x"
+    12:alias _rsync="rsync -rtxX -e 'ssh -q -T -c aes128-ctr -o Compression=no -x'"
 ```
 ## Create SSH Key
 ```shell

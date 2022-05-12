@@ -18,8 +18,8 @@ there are three variable you have to change. do not leave one of the following v
 you can change line number 220 and 226 to your RPZ-policy triggers and local-data actions. for example, if you have local-data explanation.example.com 
 ```shell
     ~$ grep -n '\sCNAME\s\.' grab_lib
-    220:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
-    226:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
+    241:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
+    247:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
     # change to your redirect page ie. explanation.example.com as a local-data action
     ~$ sed -i "s/\sCNAME\s\./ CNAME explanation.example.com./g" grab_lib
     # OR CHANGE to your redirect page ie. 192.168.0.1 as a local-data action
