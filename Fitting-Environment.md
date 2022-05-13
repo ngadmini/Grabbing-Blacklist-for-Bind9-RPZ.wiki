@@ -13,17 +13,11 @@ there are three variable you have to change. do not leave one of the following v
    RELOAD=no                  # set 'yes' to run <rndc reload>  or 'no' to <reboot>
                               # Remote Name Daemon Control (rndc)
    LC_NUMERIC=id_ID.UTF-8     # set to your locale country numeric
-```
-### modify grab_lib to your RPZ-policy if you have other
-you can change line number 220 and 226 to your RPZ-policy triggers and local-data actions. for example, if you have local-data explanation.example.com 
-```shell
-    ~$ grep -n '\sCNAME\s\.' grab_lib
-    248:   awk '{print $0" IN CNAME .""\n""*."$0" IN CNAME ."}' "$2" >> "$1"
-    254:   awk -F. '{print $5"."$4"."$3"."$2"."$1".rpz-nsip"" CNAME ."}' "$2" >> "$1"
-    # change to your redirect page ie. explanation.example.com as a local-data action
-    ~$ sed -i "s/\sCNAME\s\./ CNAME explanation.example.com./g" grab_lib
-    # OR CHANGE to your redirect page ie. 192.168.0.1 as a local-data action
-    ~$ sed -i "s/\sCNAME\s\./ A 192.168.0.1/g" grab_lib
+   RR_RH="CNAME ."            # change Resource Record <CNAME> and Right Hand Value <.>, if you have other policy
+                              # RR and RH Value, example:
+                              #   RR_RH="CNAME block.example.net."
+                              # for more detail about rpz policy action, please see :
+                              #   <https://www.zytrax.com/books/dns/ch7/rpz.html#policy-actions>
 ```
 ### Check rsync and pigz installed at your BIND9-server
 ```shell
@@ -34,7 +28,7 @@ you can change line number 220 and 226 to your RPZ-policy triggers and local-dat
      ~$ apt install -y pigz rsync
 ```
 ### Change Your BIND9-server directory structure
-For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v6.3.tar.gz)](https://objects.githubusercontent.com/github-production-release-asset-2e65be/471274079/c4ab37e0-eda6-4de8-bebc-5c8a839fa995?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20220501%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220501T163359Z&X-Amz-Expires=300&X-Amz-Signature=a17a82a294af4826aae8d951919a24a978037f1f9bab407d85c30795ba33f14a&X-Amz-SignedHeaders=host&actor_id=0&key_id=0&repo_id=471274079&response-content-disposition=attachment%3B%20filename%3Dgb4rpz-v6.3.tar.gz&response-content-type=application%2Foctet-stream) to BIND9-server.
+For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v6.4.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v6.4/gb4rpz-v6.4.tar.gz) to BIND9-server.
 ```shell
     # on your linux desktop
     ~$ grep -n "INCLUDE" v6.3/rpz.*
