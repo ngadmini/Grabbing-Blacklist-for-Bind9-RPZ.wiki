@@ -11,14 +11,14 @@ set titlecolor red,yellow
 ```shell
 ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh 
 
-Starting grab_http.sh ... DATE: 2022-04-26 TIME: 00:50:03
-PREPARING TASKs: Check grab_http.sh is execute by non-root privileges           isOK
-PREPARING TASKs: Check availability bind9-server: 'rpz.warnet-ersa.net'         isOK
-PREPARING TASKs: Check bind9-server: rpz.warnet-ersa.net for passwordless ssh   isOK
-PREPARING TASKs: Check required packages on bind9-server: rpz.warnet-ersa.net   isOK
-PREPARING TASKs: Check required packages on local host                          isOK
-PREPARING TASKs: Check availability and property of script-pack                 isOK
-PREPARING TASKs: Check the remote files isUP or isDOWN
+starting grab_http.sh ... DATE: 2022-05-14 TIME: 13:30:59
+PREPARING TASKs: check grab_http.sh is execute by non-root privileges           isOK
+PREPARING TASKs: check availability bind9-server: 'rpz.warnet-ersa.net'         isOK
+PREPARING TASKs: check bind9-server: rpz.warnet-ersa.net for passwordless ssh   isOK
+PREPARING TASKs: check required packages on bind9-server: rpz.warnet-ersa.net   isOK
+PREPARING TASKs: check required packages on local host                          isOK
+PREPARING TASKs: check availability and property of script-pack                 isOK
+PREPARING TASKs: check the remote files isUP or isDOWN
       urls_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             isUP
       urls_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          isUP
       urls_2: dsi.ut-capitole.fr/..?../phishing.tar.gz                          isUP
@@ -44,7 +44,7 @@ PREPARING TASKs: Check the remote files isUP or isDOWN
 ------------------------------
 All URLS of remote files isUP.
 
-PERFORMING TASKs: Initiating CATEGORY of domains
+PERFORMING TASKs: initiating CATEGORY of domains
        ADULT: dsi.ut-capitole.fr/..?../adult.tar.gz                             DONE
     GAMBLING: dsi.ut-capitole.fr/..?../gambling.tar.gz                          DONE
     PHISHING: dsi.ut-capitole.fr/..?../phishing.tar.gz                          DONE
@@ -53,31 +53,31 @@ PERFORMING TASKs: Initiating CATEGORY of domains
          VPN: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
   initiating: adult ipv4 malware publicite redirector trust+ (6 CATEGORIES)
 
-Processing TRUST+ CATEGORY with (3) additional remote file(s)
+processing TRUST+ CATEGORY with (3) additional remote file(s)
       grab_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          DONE
       grab_7: raw.githubusercontent.com/..?../db_trustpositif.txt               DONE
      grab_21: raw.githubusercontent.com/..?../domains.original                  DONE
        throw: porn domains into ADULT CATEGORY                                  DONE
       fixing: bads, duplicates and false entries at TRUST+                      DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 711.524 entries.
+    acquired: 714.833 entries.
 
-Processing ADULT CATEGORY with (3) additional remote file(s)
+processing ADULT CATEGORY with (3) additional remote file(s)
       grab_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             DONE
       grab_6: blocklistproject.github.io/..?../porn-nl.txt                      DONE
       grab_7: raw.githubusercontent.com/..?../db_trustpositif.txt               DONE
       fixing: bads, duplicates and false entries at ADULT                       DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 4.778.199 entries.
+    acquired: 4.829.880 entries.
 
-Processing REDIRECTOR CATEGORY with (2) additional remote file(s)
+processing REDIRECTOR CATEGORY with (2) additional remote file(s)
       grab_4: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
       grab_5: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
       fixing: bads, duplicates and false entries at REDIRECTOR                  DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 108.744 entries.
+    acquired: 108.747 entries.
 
-Processing PUBLICITE CATEGORY with (5) additional remote file(s)
+processing PUBLICITE CATEGORY with (5) additional remote file(s)
       grab_3: dsi.ut-capitole.fr/..?../publicite.tar.gz                         DONE
       grab_8: pgl.yoyo.org/..?../serverlist.php?hostformat=nohtml               DONE
       grab_9: v.firebog.net/..?../Easylist.txt                                  DONE
@@ -85,9 +85,9 @@ Processing PUBLICITE CATEGORY with (5) additional remote file(s)
      grab_11: s3.amazonaws.com/..?../simple_ad.txt                              DONE
       fixing: bads, duplicates and false entries at PUBLICITE                   DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 49.868 entries.
+    acquired: 48.933 entries.
 
-Processing MALWARE CATEGORY with (8) additional remote file(s)
+processing MALWARE CATEGORY with (8) additional remote file(s)
       grab_2: dsi.ut-capitole.fr/..?../phishing.tar.gz                          DONE
      grab_12: raw.githubusercontent.com/..?../hostnames.txt                     DONE
      grab_13: urlhaus.abuse.ch/..?../rpz                                        DONE
@@ -98,33 +98,33 @@ Processing MALWARE CATEGORY with (8) additional remote file(s)
      grab_18: raw.githubusercontent.com/..?../malware                           DONE
       fixing: bads, duplicates and false entries at MALWARE                     DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 824.565 entries.
+    acquired: 769.445 entries.
 
-Processing IPV4 CATEGORY with (2) additional remote file(s)
+processing IPV4 CATEGORY with (2) additional remote file(s)
      grab_19: raw.githubusercontent.com/..?../firehol_level3.netset             DONE
      grab_20: raw.githubusercontent.com/..?../malware.ip                        DONE
       fixing: bads, duplicates and false entries at IPV4                        DONE
-    acquired: 164.861 entries.
+    acquired: 164.057 entries.
 
-Acquired domains (6 CATEGORIES) in summary:
-       adult: 4.778.199 entries
-        ipv4:   164.861 entries
-     malware:   824.565 entries
-   publicite:    49.868 entries
-  redirector:   108.744 entries
-      trust+:   711.524 entries
-       TOTAL: 6.637.761 entries
+acquired domains (6 CATEGORIES) in summary:
+       adult: 4.829.880 entries
+        ipv4:   164.057 entries
+     malware:   769.445 entries
+   publicite:    48.933 entries
+  redirector:   108.747 entries
+      trust+:   714.833 entries
+       TOTAL: 6.635.895 entries
 
 PRUNING: sub-domains if parent-domains present and sub-nets into CIDR blocks if any
-       adult: 4.751.766 entries
-        ipv4:   133.385 entries
-     malware:   523.363 entries
-   publicite:    49.479 entries
-  redirector:   108.743 entries
-      trust+:   649.610 entries
-       TOTAL: 6.216.346 entries
+       adult: 4.802.728 entries
+        ipv4:   132.575 entries
+     malware:   530.439 entries
+   publicite:    48.543 entries
+  redirector:   108.746 entries
+      trust+:   653.305 entries
+       TOTAL: 6.276.336 entries
 
-[INFO] Completed IN 2:18s
+[INFO] completed IN 2:15s
 WARNING: there are still remaining duplicate entries between domain lists.
          consider continue to next TASKs.
 
@@ -133,21 +133,21 @@ CHOOSE one of the following options :
    2. option [1] and rewriting all domain lists to RPZ format [db.* files]
    3. options [1,2] and incrementing serial at zone files [rpz.*]
    4. options [1,2,3] and syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
-   *. other than above to QUIT
+   *. quit
 ENTER: [1|2|3|4|*]              4
 
-[4'th] TASK options chosen
+[4'th] TASK options choosen
 CONTINUED to : ~eliminating duplicate entries between domain lists
                ~rewriting all domain lists to RPZ format [db.* files]
                ~incrementing serial zone files [rpz.*]
                ~syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
       WARNING: host rpz.warnet-ersa.net will REBOOT due to low memory
                use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
-Performing task based on 4'th options ...
+Performing tasks based on 4'th options ...
 
 [1'st] TASKs:
-Starting grab_dedup.sh ... DATE: 2022-04-26 TIME: 00:52:30
-[INFO] Eliminating duplicate entries between domain lists
+starting grab_dedup.sh ... DATE: 2022-05-14 TIME: 13:34:03
+[INFO] eliminating duplicate entries between domain lists
 [INFO] FOUND 6 domain lists: adult ipv4 malware publicite redirector trust+
 eliminating duplicate entries based on ADULT
    STEP 1.2 = deduplicating malware entries             DONE
@@ -166,21 +166,21 @@ eliminating duplicate entries based on REDIRECTOR
    STEP 4.5 = deduplicating trust+ entries              DONE
 eliminating duplicate entries based on TRUST+           do nothing
 
-deduplicating domain lists (6 CATEGORIES) in summary:
-       adult: 4.751.766 entries
-        ipv4:   133.385 entries
-     malware:   490.197 entries
-   publicite:    38.756 entries
-  redirector:   107.200 entries
-      trust+:   624.549 entries
-       TOTAL: 6.145.853 entries
-[INFO] Completed IN 0:8s
+[INFO] deduplicating domains (6 CATEGORIES) in summary:
+       adult: 4.802.728 entries
+        ipv4:   132.575 entries
+     malware:   497.294 entries
+   publicite:    38.000 entries
+  redirector:   107.203 entries
+      trust+:   628.913 entries
+       TOTAL: 6.206.713 entries
+[INFO] completed IN 0:8s
 
 
-[2'nd] TASKs:
-Starting grab_build.sh ... DATE: 2022-04-26 TIME: 00:52:38
-[INFO] Splitting adult category to 750.000 lines/sub-category
-[INFO] Rewriting all domain lists to RPZ format :
+[2'th] TASKs:
+starting grab_build.sh ... DATE: 2022-05-14 TIME: 13:34:11
+[INFO] splitting adult category to 750.000 lines/sub-category
+[INFO] rewriting all domain lists to RPZ format :
 adultaa adultab adultac adultad adultae adultaf adultag ipv4 malware publicite redirector trust+
     rewriting ADULTAA to db.adultaa       :  1.500.002 entries
     rewriting ADULTAB to db.adultab       :  1.500.002 entries
@@ -188,32 +188,33 @@ adultaa adultab adultac adultad adultae adultaf adultag ipv4 malware publicite r
     rewriting ADULTAD to db.adultad       :  1.500.002 entries
     rewriting ADULTAE to db.adultae       :  1.500.002 entries
     rewriting ADULTAF to db.adultaf       :  1.500.002 entries
-    rewriting ADULTAG to db.adultag       :    503.534 entries
-    rewriting IPV4 to db.ipv4             :    133.387 entries
-    rewriting MALWARE to db.malware       :    980.396 entries
-    rewriting PUBLICITE to db.publicite   :     77.514 entries
-    rewriting REDIRECTOR to db.redirector :    214.402 entries
-    rewriting TRUST+ to db.trust+         :  1.249.100 entries
-                                    TOTAL : 12.158.345 entries
-[INFO] Completed IN 0:8s
+    rewriting ADULTAG to db.adultag       :    605.458 entries
+    rewriting IPV4 to db.ipv4             :    132.577 entries
+    rewriting MALWARE to db.malware       :    994.590 entries
+    rewriting PUBLICITE to db.publicite   :     76.002 entries
+    rewriting REDIRECTOR to db.redirector :    214.408 entries
+    rewriting TRUST+ to db.trust+         :  1.257.828 entries
+                                    TOTAL : 12.280.875 entries
+[INFO] completed IN 0:9s
 
 
 [3'th] TASKs:
-Starting grab_cereal.sh ... DATE: 2022-04-26 TIME: 00:52:46
-[INFO] Incrementing serial of zone files (rpz.* files)
+starting grab_cereal.sh ... DATE: 2022-05-14 TIME: 13:34:20
+[INFO] incrementing serial of zone files (rpz.* files)
 [INFO] FOUND:   12 complete
-[INFO] ALL serial zones incremented to 2022042602
-[INFO] Completed IN 0:0s
+[INFO] all serial zones incremented to 2022051414
+[INFO] completed IN 0:0s
 
 
 [4'th] TASKs:
-Starting grab_scp.sh ... DATE: 2022-04-26 TIME: 00:52:46
-[INFO] archiving oldDB, save in root@rpz.warnet-ersa.net:/home/rpz-2022-04-26.tar.gz
+starting grab_scp.sh ... DATE: 2022-05-14% TIME: 13:34:20
+[INFO] archiving oldDB, save in root@rpz.warnet-ersa.net:/home/rpz-2022-05-14.tar.gz
 [INFO] find and remove old RPZ dBase archive in rpz.warnet-ersa.net:/home
 [INFO] syncronizing the latest RPZ dBase to rpz.warnet-ersa.net:/etc/bind/zones-rpz/
-[INFO] host: rpz.warnet-ersa.net scheduled for reboot at 00:57:57
+[INFO] host: rpz.warnet-ersa.net scheduled for reboot at 13:39:31
 [INFO] use 'shutdown -c' at host: rpz.warnet-ersa.net to abort
-[INFO] Completed IN 0:11s
+
+[INFO] completed IN 0:11s
 
 
 TASKs based on 4'th options: DONE
