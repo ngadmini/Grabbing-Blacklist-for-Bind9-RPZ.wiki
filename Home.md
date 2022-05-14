@@ -213,7 +213,6 @@ starting grab_scp.sh ... DATE: 2022-05-14% TIME: 13:34:20
 [INFO] syncronizing the latest RPZ dBase to rpz.warnet-ersa.net:/etc/bind/zones-rpz/
 [INFO] host: rpz.warnet-ersa.net scheduled for reboot at 13:39:31
 [INFO] use 'shutdown -c' at host: rpz.warnet-ersa.net to abort
-
 [INFO] completed IN 0:11s
 
 
