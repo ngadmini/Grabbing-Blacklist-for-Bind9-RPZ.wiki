@@ -13,8 +13,9 @@ there are 4 variables you have to change. do not leave one of the following vari
    RELOAD=no                  # set 'yes' to run <rndc reload>  or 'no' to <reboot>
                               # Remote Name Daemon Control (rndc)
    LC_NUMERIC=id_ID.UTF-8     # set to your locale country numeric
-   RR_RH="CNAME ."            # change Resource Record <CNAME> and Right Hand Value <.>, if you have other policy
-                              # RR and RH Value, example:
+   RR_RH="CNAME ."            # change Resource Record <CNAME> and Right Hand Value <.>, if you have other
+                              # policy of RR and RH Value.
+                              # ie. change Right Hand Value with <block.example.net.> :
                               #   RR_RH="CNAME block.example.net."
                               # for more detail about rpz policy action, please see :
                               #   <https://www.zytrax.com/books/dns/ch7/rpz.html#policy-actions>
