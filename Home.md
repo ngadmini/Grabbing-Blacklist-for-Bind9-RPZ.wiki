@@ -16,8 +16,8 @@ PREPARING TASKs: check grab_http.sh is execute by non-root privileges           
 PREPARING TASKs: check availability remote-host: rpz.warnet-ersa.net            isOK
 PREPARING TASKs: check remote-host: rpz.warnet-ersa.net for passwordless ssh    isOK
 PREPARING TASKs: check required packages on remote-host: rpz.warnet-ersa.net    isOK
-PREPARING TASKs: check required packages on local-host                          isOK
-PREPARING TASKs: check availability and property of script-pack on local-host   isOK
+PREPARING TASKs: check required packages on local-host: Q4OS                    isOK
+PREPARING TASKs: check property of script-pack on local-host:Q4OS               isOK
 PREPARING TASKs: check the remote-files isUP or isDOWN
       urls_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             isUP
       urls_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          isUP
