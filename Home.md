@@ -1,4 +1,4 @@
-<h1 align="center">wellcom to unofficial wiki</h1>
+<h1 align="center">wellcome to unofficial wiki</h1>
 
 we use nano editor with the following profile in ~/.nanorc:
 ```shell
@@ -133,6 +133,7 @@ CHOOSE one of the following options :
    2. option [1] and rewriting all CATEGORIES to RPZ format [db.* files]
    3. options [1,2] and incrementing serial at zone-files [rpz.*]
    4. options [1,2,3] and syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
+      also,'rndc reload' will be executed too
    *. quit
 ENTER: [1|2|3|4|*]              4
 
