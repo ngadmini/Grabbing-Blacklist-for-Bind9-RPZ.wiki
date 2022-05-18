@@ -203,7 +203,7 @@ starting grab_cereal.sh at Sel 17 Mei 2022 11:25:13  WIB
 [INFO] incrementing serial of zone-files (rpz.* files)
 [INFO] FOUND:   12 zone-files (complete)
 [INFO] all serial zones incremented to 2022051734
-[INFO] completed IN: 235,00 ms
+[INFO] completed IN 235,00 ms
 
 
 [4'th] TASKs:
