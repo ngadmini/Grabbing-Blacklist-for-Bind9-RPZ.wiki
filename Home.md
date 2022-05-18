@@ -142,8 +142,7 @@ CONTINUED to : ~eliminating duplicate entries between CATEGORY
                ~rewriting all CATEGORIES to RPZ format [db.* files]
                ~incrementing serial zone-files [rpz.*]
                ~syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
-      WARNING: host rpz.warnet-ersa.net will REBOOT due to low memory
-               use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
+      WARNING: 'rndc reload' will be executed too. press 'Ctrl C' to abort
 Performing tasks based on 4'th options ...
 
 [1'st] TASKs:
