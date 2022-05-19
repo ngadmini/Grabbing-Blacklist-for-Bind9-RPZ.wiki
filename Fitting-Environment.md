@@ -32,12 +32,12 @@ there are 4 variables you have to change. do not leave one of the following vari
 For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v6.4.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v6.4/gb4rpz-v6.4.tar.gz) to BIND9-server.
 ```shell
     # on your linux desktop
-    ~$ grep -n "INCLUDE" v6.3/rpz.*
-    v6.3/rpz.adultaa:16:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
+    ~$ grep -n "INCLUDE" v6.4/rpz.*
+    v6.4/rpz.adultaa:20:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
     ... sliced ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
-    ~$ scp v6.3/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
+    ~$ scp v6.4/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
     ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files
