@@ -15,7 +15,7 @@ there are 4 variables you have to change. do not leave one of the following vari
    LC_NUMERIC=id_ID.UTF-8     # set to your locale country numeric
    RR_RH="CNAME ."            # change Resource Record <CNAME> and Right Hand Value <.>, if you have other
                               # policy of RR and RH Value.
-                              # ie. change Right Hand Value with <block.example.net.> :
+                              # for example, change Right Hand Value with <block.example.net.> :
                               #   RR_RH="CNAME block.example.net."
                               # for more detail about rpz policy action, please see :
                               #   <https://www.zytrax.com/books/dns/ch7/rpz.html#policy-actions>
@@ -29,15 +29,15 @@ there are 4 variables you have to change. do not leave one of the following vari
      ~$ apt install -y pigz rsync
 ```
 ### Change Your BIND9-server directory structure
-For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v6.4.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v6.4/gb4rpz-v6.4.tar.gz) to BIND9-server.
+For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v6.5.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v6.5/gb4rpz-v6.5.tar.gz) to BIND9-server.
 ```shell
     # on your linux desktop
-    ~$ grep -n "INCLUDE" v6.4/rpz.*
-    v6.4/rpz.adultaa:20:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
+    ~$ grep -n "INCLUDE" v6.5/rpz.*
+    v6.5/rpz.adultaa:20:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
     ... sliced ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
-    ~$ scp v6.4/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
+    ~$ scp v6.5/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
     ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files
