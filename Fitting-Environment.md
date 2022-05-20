@@ -19,6 +19,8 @@ there are 4 variables you have to change. do not leave one of the following vari
                               #   RR_RH="CNAME block.example.net."
                               # for more detail about rpz policy action, please see :
                               #   <https://www.zytrax.com/books/dns/ch7/rpz.html#policy-actions>
+   ZONE_DIR=/etc/bind/zones-rpz
+                              # change to directory where zone-files (rpz.* and db.*) are located
 ```
 ### Check rsync and pigz installed at your BIND9-server
 ```shell
