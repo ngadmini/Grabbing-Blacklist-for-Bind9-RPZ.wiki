@@ -9,18 +9,24 @@
 ### Modify grab_cnf to Your BIND9-server environment
 below, some variables you have to change. do not leave one of the following variables undefined. script will be terminated with error
 ```shell
-   HOST=rpz.warnet-ersa.net   # specify in fqdn or ip-address
-   RNDC_RELOAD=yes            # Remote Name Daemon Control (rndc)
-                              # set 'yes' to run <rndc reload>  or 'no' to <reboot>
-   LC_NUMERIC=id_ID.UTF-8     # set to your locale country numeric
-   RR_RH="CNAME ."            # change Resource Record <CNAME> and Right Hand Value <.>, if you have other
-                              # policy of RR and RH Value.
-                              # for example, change Right Hand Value with <block.example.net.> :
-                              #   RR_RH="CNAME block.example.net."
-                              # for more detail about rpz policy action, please see :
-                              #   <https://www.zytrax.com/books/dns/ch7/rpz.html#policy-actions>
-   ZONE_DIR=/etc/bind/zones-rpz
-                              # change to directory where zone-files (rpz.* and db.*) are located
+      HOST=rpz.warnet-ersa.net   # specify in fqdn or ip-address
+      RNDC_RELOAD=yes            # reload Remote Name Daemon Control (rndc)
+                                 # set 'yes' to run <rndc reload>  or 'no' to <reboot>
+      LC_NUMERIC=id_ID.UTF-8     # set to your locale country numeric
+      RPZ_DOM="CNAME ."          # QNAME Trigger with NXDOMAIN Action for domains
+      RPZ_IPV="rpz-nsip CNAME ." # NS-IP Trigger with NXDOMAIN Action for ip-address
+                                 # change Resource Record <CNAME> and Right Hand Value <.>
+                                 # if you have other policy RR and RH Value.
+                                 # for example, change Right Hand Value with <block.example.net.>:
+                                 #   RPZ_DOM="CNAME block.example.net."
+                                 #   or
+                                 #   RPZ_DOM="IN CNAME block.example.net."
+                                 #   RPZ_IPV="rpz-nsip CNAME block.example.net."
+                                 # for more detail about rpz policy action, please see:
+                                 #   <https://www.zytrax.com/books/dns/ch7/rpz.html#policy-actions>
+                                 # this below value <RR_RH="CNAME ."> are define for:
+      ZONE_DIR=/etc/bind/zones-rpz
+                                 # change to directory where zone-files (rpz.* and db.*) are located
 ```
 ### Check rsync and pigz installed at your BIND9-server
 ```shell
