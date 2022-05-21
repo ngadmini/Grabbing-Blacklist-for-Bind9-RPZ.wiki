@@ -7,7 +7,7 @@
      ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
 ```
 ### Modify grab_cnf to Your BIND9-server environment
-below, some variables you have to change. do not leave one of the following variables undefined. script will be terminated with error
+below, some variables you have to change. do not leave one of the following variables undefined. it's will be terminating script with error
 ```shell
       HOST=rpz.warnet-ersa.net   # specify in fqdn or ip-address
       RNDC_RELOAD=yes            # reload Remote Name Daemon Control (rndc)
