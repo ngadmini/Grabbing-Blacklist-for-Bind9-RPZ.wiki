@@ -179,7 +179,7 @@ eliminating duplicate entries based on TRUST+           do nothing
 [INFO] completed IN 0m:8s
 
 
-[2'th] TASKs:
+[2'nd] TASKs:
 starting grab_build.sh at Kam 19 Mei 2022 05:28:31  WIB
 [INFO] splitting txt.adult to 750.000 lines/sub-category :
 txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adultag
