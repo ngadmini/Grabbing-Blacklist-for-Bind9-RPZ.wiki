@@ -7,7 +7,7 @@
      ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
 ```
 ### Modify grab_cnf to Your BIND9-server environment
-below, some variables you have to change. do not leave one of the following variables undefined. it's will be terminating script with error
+below, some variables you have to change and do not leave one of the following variables undefined.
 ```shell
       HOST=rpz.warnet-ersa.net   # specify in fqdn or ip-address
       RNDC_RELOAD=yes            # reload Remote Name Daemon Control (rndc)
@@ -24,7 +24,6 @@ below, some variables you have to change. do not leave one of the following vari
                                  #   RPZ_IPV="rpz-nsip CNAME block.example.net."
                                  # for more detail about rpz policy action, please see:
                                  #   <https://www.zytrax.com/books/dns/ch7/rpz.html#policy-actions>
-                                 # this below value <RR_RH="CNAME ."> are define for:
       ZONE_DIR=/etc/bind/zones-rpz
                                  # change to directory where zone-files (rpz.* and db.*) are located
 ```
