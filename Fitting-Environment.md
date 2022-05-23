@@ -13,15 +13,15 @@ below, some variables you have to change and do not leave one of the following v
       RNDC_RELOAD=yes            # reload Remote Name Daemon Control (rndc)
                                  # set 'yes' to run <rndc reload>  or 'no' to <reboot>
       LC_NUMERIC=id_ID.UTF-8     # set to your locale country numeric
-      RPZ_DOM="CNAME ."          # QNAME Trigger with NXDOMAIN Action for domains
-      RPZ_IPV="rpz-nsip CNAME ." # NS-IP Trigger with NXDOMAIN Action for ip-address
+      RPZ_DOM=CNAME .            # QNAME Trigger with NXDOMAIN Action for domains
+      RPZ_IPV=rpz-nsip CNAME .   # NS-IP Trigger with NXDOMAIN Action for ip-address
                                  # change Resource Record <CNAME> and Right Hand Value <.>
                                  # if you have other policy RR and RH Value.
                                  # for example, change Right Hand Value with <block.example.net.>:
-                                 #   RPZ_DOM="CNAME block.example.net."
+                                 #   RPZ_DOM=CNAME block.example.net.
                                  #   or
-                                 #   RPZ_DOM="IN CNAME block.example.net."
-                                 #   RPZ_IPV="rpz-nsip CNAME block.example.net."
+                                 #   RPZ_DOM=IN CNAME block.example.net.
+                                 #   RPZ_IPV=rpz-nsip CNAME block.example.net.
                                  # for more detail about rpz policy action, please see:
                                  #   <https://www.zytrax.com/books/dns/ch7/rpz.html#policy-actions>
       ZONE_DIR=/etc/bind/zones-rpz
