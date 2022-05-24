@@ -95,7 +95,8 @@ view "trusted" {
       zone "publicite.domain";
       zone "redirector.domain";
       zone "safe.domain";
-      zone "trust+.domain";
+      zone "trust+aa.domain";
+      zone "trust+ab.domain";
       } break-dnssec yes qname-wait-recurse no nsip-wait-recurse no max-policy-ttl 604800;
    include "/etc/bind/zones.rfc1918";	# we don't use reverse-zone
    include "/etc/bind/named.conf.default-zones";
@@ -128,6 +129,7 @@ zone "malware.domain" {type master;check-names ignore;file "/etc/bind/rpz.malwar
 zone "publicite.domain" {type master;check-names ignore;file "/etc/bind/rpz.publicite";};
 zone "redirector.domain" {type master;check-names ignore;file "/etc/bind/rpz.redirector";};
 zone "safe.domain" {type master;check-names ignore;file "/etc/bind/rpz.safe";};
-zone "trust+.domain" {type master;check-names ignore;file "/etc/bind/rpz.trust+";};
+zone "trust+aa.domain" {type master;check-names ignore;file "/etc/bind/rpz.trust+aa";};
+zone "trust+ab.domain" {type master;check-names ignore;file "/etc/bind/rpz.trust+ab";};
 zone "warnet-ersa.net" {type master;file "/etc/bind/rpz.warsa";};
 ```
