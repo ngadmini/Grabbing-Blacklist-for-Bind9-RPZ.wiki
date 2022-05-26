@@ -6,7 +6,7 @@
      #IF not, install with
      ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
 ```
-### Modify grab_cnf to Your BIND9-server environment
+### Modify grab_config to Your BIND9-server environment
 below, some variables you have to change and do not leave one of the following variables undefined.
 ```shell
       HOST=rpz.warnet-ersa.net   # specify in fqdn or ip-address
@@ -40,7 +40,7 @@ For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (
 ```shell
     # on your linux desktop
     ~$ grep -n "INCLUDE" v6.6/rpz.*
-    v6.6/rpz.adultaa:20:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
+    v6.6/rpz.adultaa:21:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
     ... sliced ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
