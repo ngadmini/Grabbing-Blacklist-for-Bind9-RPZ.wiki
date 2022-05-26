@@ -126,13 +126,13 @@ WARNING: there are still remaining duplicate entries between CATEGORIES.
          consider continue to next TASKs.
 
 CHOOSE one of the following options :
-        1) eliminating duplicate entries between CATEGORY
-        2) option [1] and rewriting all CATEGORIES to RPZ format [db.* files]
-        3) options [1,2] and incrementing serial at zone-files [rpz.*]
-        4) options [1,2,3] and syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
-           WARNING: host rpz.warnet-ersa.net will REBOOT due to low memory
-                    use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
-        c) use Ctrl+c to quit
+    1) eliminating duplicate entries between CATEGORY
+    2) option [1] and rewriting all CATEGORIES to RPZ format [db.* files]
+    3) options [1,2] and incrementing serial at zone-files [rpz.*]
+    4) options [1,2,3] and syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
+       WARNING: host rpz.warnet-ersa.net will REBOOT due to low memory
+                use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
+    c) use Ctrl+c to quit
 ENTER: [1|2|3|4] or Ctrl+c to quit
 4
 
