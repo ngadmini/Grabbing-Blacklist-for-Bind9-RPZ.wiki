@@ -133,13 +133,16 @@ CHOOSE one of the following options :
                use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
   ^C) use Ctrl+C to quit
 ENTER: [1|2|3|4] or Ctrl+C to quit
-3
+4
 
-[3'th] TASK options chosen
+[4'th] TASK options chosen
 CONTINUED to : 1) eliminating duplicate entries between CATEGORY
                2) rewriting all CATEGORIES to RPZ format [db.* files]
-               2) incrementing serial at zone-files [rpz.*]
-Performing tasks based on 3'th options ...
+               3) incrementing serial zone-files [rpz.*]
+               4) syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
+      WARNING: host rpz.warnet-ersa.net will REBOOT due to low memory
+               use 'shutdown -c' at HOST: rpz.warnet-ersa.net to abort
+Performing tasks based on 4'th options ...
 
 [1'st] TASKs:
 starting grab_duplic.sh at 20220603_23:17:27 WIB
@@ -207,11 +210,14 @@ starting grab_rsync.sh at 20220603_23:17:44 WIB
 [INFO] check compatibility: rpz.warnet-ersa.net with passwordless ssh                     isOK
 [INFO] check availability: /var/bind9/chroot/etc/bind/zones-rpz in rpz.warnet-ersa.net    isOK
 [INFO] check required packages in rpz.warnet-ersa.net                                     isOK
-[INFO] archiving current RPZ-dBase, save in rpz.warnet-ersa.net:/home/rpz-20220604-003057.tar.gz
-[HINT] use 'unpigz -v /home/rpz-20220604-003057.tar.gz' following 'tar -xvf /home/rpz-20220604-003057.tar' to extract
+[INFO] archiving current RPZ-dBase, save in rpz.warnet-ersa.net:/home/rpz-20220603-231853.tar.gz
+[HINT] use 'unpigz -v /home/rpz-20220603-231853.tar.gz' following 'tar -xvf /home/rpz-20220603-231853.tar' to extract
 [INFO] find and remove old RPZ-dBase archive in rpz.warnet-ersa.net:/home
 [INFO] syncronizing the latest RPZ-dBase to rpz.warnet-ersa.net:/var/bind9/chroot/etc/bind/zones-rpz
-[INFO] host: rpz.warnet-ersa.net scheduled for reboot at 00:35:56
+[INFO] host: rpz.warnet-ersa.net scheduled for reboot at 23:22:53
 [HINT] use 'shutdown -c' at host: rpz.warnet-ersa.net to abort
 [INFO] completed IN 0m:9s
+
+TASKs based on 4'th options: DONE
+bye!
 ```
