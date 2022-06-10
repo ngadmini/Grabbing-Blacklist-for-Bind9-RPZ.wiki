@@ -36,15 +36,15 @@ below, some variables you have to change and do not leave one of the following v
      ~$ apt install -y pigz rsync
 ```
 ### Change Your BIND9-server directory structure
-For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v6.9.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v6.9/gb4rpz-v6.9.tar.gz) to BIND9-server.
+For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v7.0.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v7.0/gb4rpz-v7.0.tar.gz) to BIND9-server.
 ```shell
     # on your linux desktop
-    ~$ grep -n "INCLUDE" v6.9/rpz.*
-    v6.9/rpz.adultaa:21:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
+    ~$ grep -n "INCLUDE" v7.0/rpz.*
+    v7.0/rpz.adultaa:21:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
     ... sliced ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
-    ~$ scp v6.9/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
+    ~$ scp v7.0/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
     ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files
