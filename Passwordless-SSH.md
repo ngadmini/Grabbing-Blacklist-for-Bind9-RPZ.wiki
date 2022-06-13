@@ -2,8 +2,8 @@
 your linux desktop and BIND9-server, both must configure to use passwordless for ssh, scp dan rsync connections
 ```shell
     ~$ grep -n "alias\s\(_ssh\|_snc\)" grab_library
-    15:alias _ssh="ssh -q -T -c aes128-ctr -o Compression=no -x"
-    18:alias _rsync="rsync -rtxX -e 'ssh -q -T -c aes128-ctr -o Compression=no -x'"
+    14:alias _ssh="ssh -q -T -c aes128-ctr -o Compression=no -x"
+    17:alias _rsync="rsync -rtxX -e 'ssh -q -T -c aes128-ctr -o Compression=no -x'"
 ```
 ## Create SSH Key
 ```shell
