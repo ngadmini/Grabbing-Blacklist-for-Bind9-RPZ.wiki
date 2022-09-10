@@ -144,7 +144,7 @@ CONTINUED to : 1) eliminating duplicate entries between CATEGORY
                use 'shutdown -c' at remote-host: rpz.warnet-ersa.net to abort
 Performing tasks based on 4'th options ...
 
-[1'th] TASKs:
+[1'st] TASKs:
 starting grab_duplic.sh v7.3 at 2022-06-14 01:42:01 WIB
 [INFO] eliminating duplicate entries between CATEGORY
 [INFO] FOUND 6 CATEGORIES: adult ipv4 malware publicite redirector trust+
