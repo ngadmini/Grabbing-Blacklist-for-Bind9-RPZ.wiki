@@ -13,3 +13,4 @@
     - [named.conf](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#namedconf)
     - [named.conf.local](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#namedconflocal)
     - [named.conf.trusted-zones](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Fitting-Environment#namedconftrusted-zones)
+- [Tool](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Tool)
