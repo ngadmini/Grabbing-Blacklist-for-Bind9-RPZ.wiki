@@ -11,7 +11,7 @@ set titlecolor red,yellow
 ```shell
 ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh 
 
-starting grab_http.sh v7.4 at 2022-06-14 01:39:49 WIB
+starting grab_http.sh v7.5 at 2022-06-14 01:39:49 WIB
 PREPARING TASKs: check grab_http.sh is execute by non-root privileges           isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.250   isOK
 PREPARING TASKs: check properties of script-pack in local-host: 172.30.252.250  isOK
@@ -145,7 +145,7 @@ CONTINUED to : 1) eliminating duplicate entries between CATEGORY
 Performing tasks based on 4'th options ...
 
 [1'st] TASKs:
-starting grab_duplic.sh v7.4 at 2022-06-14 01:42:01 WIB
+starting grab_duplic.sh v7.5 at 2022-06-14 01:42:01 WIB
 [INFO] eliminating duplicate entries between CATEGORY
 [INFO] FOUND 6 CATEGORIES: adult ipv4 malware publicite redirector trust+
 eliminating duplicate entries based on ADULT
@@ -178,7 +178,7 @@ eliminating duplicate entries based on TRUST+           do nothing
 
 
 [2'nd] TASKs:
-starting grab_build.sh v7.4 at 2022-06-14 01:42:10 WIB
+starting grab_build.sh v7.5 at 2022-06-14 01:42:10 WIB
 [INFO] splitting txt.adult to 749.999 lines/sub-category:
 txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adultag 
 [INFO] rewriting all CATEGORIES to RPZ format
@@ -199,7 +199,7 @@ txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adul
 
 
 [3'th] TASKs:
-starting grab_cereal.sh v7.4 at 2022-06-14 01:42:18 WIB
+starting grab_cereal.sh v7.5 at 2022-06-14 01:42:18 WIB
 [INFO] incrementing serial of zone-files
 [INFO] FOUND: 12 zone-files (complete)
 [INFO] all serial zone-files incremented to 2022061401
@@ -207,7 +207,7 @@ starting grab_cereal.sh v7.4 at 2022-06-14 01:42:18 WIB
 
 
 [4'th] TASKs:
-starting grab_rsync.sh v7.4 at 2022-06-14 01:42:18 WIB
+starting grab_rsync.sh v7.5 at 2022-06-14 01:42:18 WIB
 [INFO] check availability: RPZ-dBase and zone-files in local-host: 172.30.252.250           isOK
 [INFO] check availability remote-host: rpz.warnet-ersa.net                                  isUP
 [INFO] check passwordless ssh compatibility: rpz.warnet-ersa.net                            isOK
