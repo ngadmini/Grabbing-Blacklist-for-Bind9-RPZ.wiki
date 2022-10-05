@@ -9,22 +9,11 @@
 ### Modify grab_config to Your BIND9-server environment
 below, some variables you have to change and do not leave one of the following variables undefined.
 ```shell
-      HOST=rpz.warnet-ersa.net   # specify in fqdn or ip-address
-      RNDC_RELOAD=yes            # reload Remote Name Daemon Control (rndc)
-                                 # set 'yes' to run <rndc reload>  or 'no' to <reboot>
-      RPZ_DOM=CNAME .            # QNAME Trigger with NXDOMAIN Action for domains
-      RPZ_IPV=rpz-nsip CNAME .   # NS-IP Trigger with NXDOMAIN Action for ip-address
-                                 # change Resource Record <CNAME> and Right Hand Value <.>
-                                 # if you have other policy RR and RH Value.
-                                 # for example, change Right Hand Value with <block.example.net.>:
-                                 #   RPZ_DOM=CNAME block.example.net.
-                                 #   or
-                                 #   RPZ_DOM=IN CNAME block.example.net.
-                                 #   RPZ_IPV=rpz-nsip CNAME block.example.net.
-                                 # for more detail about rpz policy action, please see:
-                                 #   <https://www.zytrax.com/books/dns/ch7/rpz.html#policy-actions>
+      HOST=rpz.warnet-ersa.net
+      RNDC_RELOAD=yes
+      RPZ_DOM=CNAME .
+      RPZ_IPV=rpz-nsip CNAME .
       ZONE_DIR=/etc/bind/zones-rpz
-                                 # change to directory where zone-files (rpz.* and db.*) are located
 ```
 ### Check rsync and pigz installed at your BIND9-server
 ```shell
@@ -39,7 +28,7 @@ For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (
 ```shell
     # on your linux desktop
     ~$ grep -n "INCLUDE" v7.5/rpz.*
-    v7.5/rpz.adultaa:21:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"
+    v7.5/rpz.adultaa:25:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"  
     ... sliced ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
@@ -57,7 +46,6 @@ Depending on your preference, usually adjustments are made to the **named.conf a
 # this configuration file.
 # If you are just adding zones, please do that in /etc/bind/named.conf.local
 
-# https://www.countryipblocks.net/bogons/cidr_ipv4_bogons.txt
 # https://www.team-cymru.org/Services/Bogons/bogon-bn-agg.txt
 acl "bogon" { 0/8; 100.64/10; 169.254/16; 192/24; 192.0.2/24; 198.18/15; 198.51.100/24; 203.0.113/24; 224/3; 240/4;};
 acl "inter" { localhost; 192.168/16; 172.16/12; 10/8; };
@@ -88,7 +76,6 @@ view "trusted" {
       zone "adultae.domain";
       zone "adultaf.domain";
       zone "adultag.domain";
-      zone "doh.domain";
       zone "ipv4.domain";
       zone "malware.domain";
       zone "publicite.domain";
@@ -121,7 +108,6 @@ zone "adultad.domain" {type master;check-names ignore;file "/etc/bind/rpz.adulta
 zone "adultae.domain" {type master;check-names ignore;file "/etc/bind/rpz.adultae";};
 zone "adultaf.domain" {type master;check-names ignore;file "/etc/bind/rpz.adultaf";};
 zone "adultag.domain" {type master;check-names ignore;file "/etc/bind/rpz.adultag";};
-zone "doh.domain" {type master;check-names ignore;file "/etc/bind/rpz.doh";};
 zone "ipv4.domain" {type master;check-names ignore;file "/etc/bind/rpz.ipv4";};
 zone "malware.domain" {type master;check-names ignore;file "/etc/bind/rpz.malware";};
 zone "publicite.domain" {type master;check-names ignore;file "/etc/bind/rpz.publicite";};
