@@ -104,22 +104,24 @@ processing IPV4 CATEGORY with (2) additional remote-files
     acquired: 167.018 entries.
 
 processing raw-domains (6 CATEGORIES) in summary:
-       adult: 5.071.651 entries
-        ipv4:   167.018 entries
-     malware:   807.112 entries
+       adult: 5.072.018 entries
+        ipv4:   167.594 entries
+     malware:   834.702 entries
    publicite:    73.569 entries
   redirector:   108.767 entries
-      trust+:   769.814 entries
-       TOTAL: 6.997.931 entries
+      trust+:   772.569 entries
+       TOTAL: 7.029.219 entries
+  disk-usage:   162,953 Megabytes
 
 PRUNING: sub-domains if parent-domains present and IPV4 into CIDR blocks if any
-       adult: 5.039.909 entries
-        ipv4:   135.542 entries
-     malware:   559.089 entries
+       adult: 5.040.216 entries
+        ipv4:   136.109 entries
+     malware:   586.657 entries
    publicite:    52.182 entries
   redirector:   108.766 entries
-      trust+:   705.920 entries
-       TOTAL: 6.601.408 entries
+      trust+:   708.634 entries
+       TOTAL: 6.632.564 entries
+  disk-usage:   155,298 Megabytes
 
 [INFO] completed IN 5m:26s:994ms
 [WARN] there are still remaining duplicate entries between CATEGORIES
@@ -167,14 +169,14 @@ eliminating duplicate entries based on REDIRECTOR
 eliminating duplicate entries based on TRUST+           do nothing
 
 [INFO] deduplicating raw-domains (6 CATEGORIES) in summary:
-       adult: 5.039.909 entries
-        ipv4:   135.542 entries
-     malware:   525.488 entries
+       adult: 5.040.216 entries
+        ipv4:   136.109 entries
+     malware:   553.056 entries
    publicite:    41.126 entries
   redirector:   107.216 entries
-      trust+:   682.142 entries
-       TOTAL: 6.531.423 entries
-  disk-usage:   153,554 Megabytes
+      trust+:   684.845 entries
+       TOTAL: 6.562.568 entries
+  disk-usage:   154,069 Megabytes
 [INFO] completed IN 0m:9s:95ms
 
 
@@ -189,14 +191,14 @@ txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adul
     rewriting txt.adultad to db.adultad       :  1.500.000 entries
     rewriting txt.adultae to db.adultae       :  1.500.000 entries
     rewriting txt.adultaf to db.adultaf       :  1.500.000 entries
-    rewriting txt.adultag to db.adultag       :  1.079.832 entries
-    rewriting txt.ipv4 to db.ipv4             :    135.544 entries
-    rewriting txt.malware to db.malware       :  1.050.978 entries
+    rewriting txt.adultag to db.adultag       :  1.080.446 entries
+    rewriting txt.ipv4 to db.ipv4             :    136.111 entries
+    rewriting txt.malware to db.malware       :  1.106.114 entries
     rewriting txt.publicite to db.publicite   :     82.254 entries
     rewriting txt.redirector to db.redirector :    214.434 entries
-    rewriting txt.trust+ to db.trust+         :  1.364.286 entries
-                                        TOTAL : 12.927.328 entries
-                                   disk-usage :    416,878 Megabytes
+    rewriting txt.trust+ to db.trust+         :  1.369.692 entries
+                                        TOTAL : 12.989.051 entries
+                                   disk-usage :    418,431 Megabytes
 [INFO] completed IN 0m:8s:320ms
 
 
