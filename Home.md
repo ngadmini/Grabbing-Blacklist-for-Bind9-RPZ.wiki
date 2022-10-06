@@ -57,7 +57,7 @@ processing TRUST+ CATEGORY with (3) additional remote-files
        throw: porn domains into ADULT CATEGORY                                  DONE
       fixing: bads, duplicates and false entries at TRUST+                      DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 769.814 entries.
+    acquired: 772.569 entries.
 
 processing ADULT CATEGORY with (3) additional remote-files
       grab_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             DONE
@@ -65,7 +65,7 @@ processing ADULT CATEGORY with (3) additional remote-files
       grab_7: raw.githubusercontent.com/..?../db_trustpositif.txt               DONE
       fixing: bads, duplicates and false entries at ADULT                       DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 5.071.651 entries.
+    acquired: 5.072.018 entries.
 
 processing REDIRECTOR CATEGORY with (2) additional remote-files
       grab_4: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
@@ -95,13 +95,13 @@ processing MALWARE CATEGORY with (8) additional remote-files
      grab_18: raw.githubusercontent.com/..?../malware                           DONE
       fixing: bads, duplicates and false entries at MALWARE                     DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 807.112 entries.
+    acquired: 834.702 entries.
 
 processing IPV4 CATEGORY with (2) additional remote-files
      grab_19: raw.githubusercontent.com/..?../firehol_level3.netset             DONE
      grab_20: raw.githubusercontent.com/..?../malware.ip                        DONE
       fixing: bads, duplicates and false entries at IPV4                        DONE
-    acquired: 167.018 entries.
+    acquired: 167.594 entries.
 
 processing raw-domains (6 CATEGORIES) in summary:
        adult: 5.072.018 entries
