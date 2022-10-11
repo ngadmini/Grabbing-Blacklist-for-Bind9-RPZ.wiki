@@ -12,7 +12,6 @@ then modify the grab_regex according to the changes
 #   ngadimin@warnet-ersa.net
 # TL;DR
 #  exception: domains with non ASCII character and ended with port = some.domains:900
-#	https://stackoverflow.com/questions/1251999/how-can-i-replace-each-newline-n-with-a-space-using-sed
 
 set -e
 export LC_ALL=C
