@@ -27,7 +27,7 @@ cd "${_tlds}"
 printf "\n[INFO] starting TLDs validation, target: %s\n" "${_url2##*/}"
 printf "[INFO] check availability remote files\n"
 for _X in "${_url1}" "${_url2}"; do
-   if ! [[ $(curl -s -o /dev/null -w "%{http_code}" "${_X}") =~ ^[02]{3}$ ]]; then
+   if ! [[ $(curl -so /dev/null -Iw "%{http_code}" "${_X}") =~ ^[02]{3}$ ]]; then
       printf "[INFO] remote files: %s NOT available\n" "${_X##*/}"
       exit 1
    fi
