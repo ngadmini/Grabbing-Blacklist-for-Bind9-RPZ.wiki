@@ -63,6 +63,7 @@ processing ADULT CATEGORY with (3) additional remote-files
       grab_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             DONE
       grab_6: blocklistproject.github.io/..?../porn-nl.txt                      DONE
       grab_7: raw.githubusercontent.com/..?../db_trustpositif.txt               DONE
+      fixing: false entries affecting google translate proxy                    DONE
       fixing: bads, duplicates and false entries at ADULT                       DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 5.072.018 entries.
@@ -93,6 +94,7 @@ processing MALWARE CATEGORY with (8) additional remote-files
      grab_16: blocklistproject.github.io/..?../malware-nl.txt                   DONE
      grab_17: blocklistproject.github.io/..?../ransomware-nl.txt                DONE
      grab_18: raw.githubusercontent.com/..?../malware                           DONE
+      fixing: false entries affecting google translate proxy                    DONE
       fixing: bads, duplicates and false entries at MALWARE                     DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 834.702 entries.
@@ -231,4 +233,3 @@ followed by 'tar -xvf /home/rpz-20221005-205853.tar'
 TASKs based on 4'th options: DONE
 bye!
 ```
-
