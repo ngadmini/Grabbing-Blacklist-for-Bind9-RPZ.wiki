@@ -1,6 +1,7 @@
 <h1 align="center">wellcome to unofficial wiki</h1>
 
-we use nano editor with the following profile in ~/.nanorc:
+- [x] we use _no password for sudo_ 'echo "$USER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers`. so that we don't have to enter your password over and over again 
+- [x] we use nano editor with the following profile in ~/.nanorc:
 ```shell
 ngadimin@Q4OS:~/Documents/rpz_workdir$ less ~/.nanorc
 set casesensitive
