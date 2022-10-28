@@ -1,7 +1,9 @@
 <h1 align="center">wellcome to unofficial wiki</h1>
 
 - [x] we use **no password for sudo:** so that we don't have to enter your password over and over again 
-```echo "$USER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers```
+```
+echo "$USER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
+```
 - [x] we use nano editor with the following profile in ~/.nanorc:
 ```shell
 ngadimin@Q4OS:~/Documents/rpz_workdir$ less ~/.nanorc

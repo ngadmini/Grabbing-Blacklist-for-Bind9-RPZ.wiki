@@ -1,6 +1,6 @@
 - [HOME](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki)
   - [The Output Display](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Home#the-output-display)
-- [Passwordless SSH](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH)
+- [Passwordless SSH and sudo](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH-and-sudo)
   - [Pointers](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH#pointers)
   - [Create SSH Key](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH#create-ssh-key)
   - [Export SSH Key](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/wiki/Passwordless-SSH#export-ssh-key)
