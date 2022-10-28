@@ -1,6 +1,6 @@
 <h1 align="center">wellcome to unofficial wiki</h1>
 
-- [x] we use **no password for sudo:** so that we don't have to enter your password over and over again 
+- [x] we use **no password for sudo,** so that we don't have to enter your password over and over again 
 ```
 echo "$USER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
 ```
