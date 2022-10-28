@@ -1,5 +1,9 @@
 ## Pointers
-your linux desktop and BIND9-server, both must configure to use passwordless for ssh, scp dan rsync connections
+- [x] add yourself to the sudoers list so that you don't have to enter your password over and over again:
+```shell
+echo "$USER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
+```
+- [x] your linux desktop and BIND9-server, both must configure to use passwordless for ssh and scp connections
 ```shell
     ~$ grep -n "alias\s\(_ssh\|_snc\)" grab_library
     14:alias _ssh="ssh -q -T -c aes128-ctr -o Compression=no -x"
