@@ -17,9 +17,10 @@ ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh
 
 starting grab_http.sh v7.5 at 2022-10-05 20:52:40 WIB
 PREPARING TASKs: check grab_http.sh is execute by non-root privileges           isOK
-PREPARING TASKs: check required debian-packages in local-host: 172.30.252.250   [FAIL]
-[CONFIRM]: dos2unix not installed. do you want to install it's (y/n)?           y
-[INFO]: installing dos2unix                                                     isOK
+PREPARING TASKs: check required debian-packages in local-host: 172.30.252.250
+[FAIL] dos2unix not installed
+[CONFIRM] do you want to install dos2unix (y/n) ?   y
+[INFO] installing dos2unix                                                      DONE
 PREPARING TASKs: check properties of script-pack in local-host: 172.30.252.250  isOK
 PREPARING TASKs: check availability of remote-files (in grab_urls)
       urls_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             isUP
