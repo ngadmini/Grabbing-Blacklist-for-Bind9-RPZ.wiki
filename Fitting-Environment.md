@@ -24,6 +24,26 @@ below, some variables you have to change and do not leave one of the following v
      ~$ apt install -y pigz rsync
 ```
 ### Change Your BIND9-server directory structure
+
+```shell
+Custome bind9 PATHS
+   dir: /etc/bind
+   │    ├── named.conf and named.conf.{default-zones, local, logs, options, trusted-zones}
+   │    ├── {bind, rndc}.keys 
+   │    ├── zones.rfc1918
+   │    ├── db.{0, 127, 255, empty, local}
+   │    ├── symlink to /etc/bind/zones-rpz/rpz.*
+   │    └── symlink to /etc/bind/zones-cnf/rpz.*
+   │
+   ├── dir: zones-rpz
+   │      ├── rpz.{adultaa, adultab, adultac, adultad, adultae, adultaf, adultag, ipv4, malware, publicite, redirector, trust+}
+   │      └── db.{adultaa, adultab, adultac, adultad, adultae, adultaf, adultag, ipv4, malware, publicite, redirector, trust+}
+   │
+   └── dir: zones-cnf
+          ├── rpz.safe and rpz.warsa
+          └── db.safe
+```
+
 For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v7.7.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v7.7/gb4rpz-v7.7.tar.gz) to BIND9-server.
 ```shell
     # on your linux desktop
