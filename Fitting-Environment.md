@@ -44,15 +44,15 @@ Custome bind9 PATHS
           └── db.safe
 ```
 
-For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v7.7.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v7.7/gb4rpz-v7.7.tar.gz) to BIND9-server.
+For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v8.1.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v8.1/gb4rpz-v8.1.tar.gz) to BIND9-server.
 ```shell
     # on your linux desktop
-    ~$ grep -n "INCLUDE" v7.7/rpz.*
-    v7.7/rpz.adultaa:25:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"  
+    ~$ grep -n "INCLUDE" v8.1/rpz.*
+    v8.1/rpz.adultaa:25:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"  
     ... sliced ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
-    ~$ scp v7.7/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
+    ~$ scp v8.1/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
     ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files
