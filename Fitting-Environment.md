@@ -36,8 +36,8 @@ Custome bind9 PATHS
    │    └── symlink to /etc/bind/zones-cnf/rpz.*
    │
    ├── dir: zones-rpz
-   │      ├── rpz.{adultaa, adultab, adultac, adultad, adultae, adultaf, adultag, ipv4, malware, publicite, redirector, trust+}
-   │      └── db.{adultaa, adultab, adultac, adultad, adultae, adultaf, adultag, ipv4, malware, publicite, redirector, trust+}
+   │      ├── rpz.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+}
+   │      └── db.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+}
    │
    └── dir: zones-cnf
           ├── rpz.safe and rpz.warsa
