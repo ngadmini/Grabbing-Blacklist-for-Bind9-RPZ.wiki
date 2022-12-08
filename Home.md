@@ -232,4 +232,5 @@ followed by 'tar -xvf /home/rpz-20221208-210554.tar'
 
 
 TASKs based on 4'th options: DONE
+bye!
 ```
