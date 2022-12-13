@@ -203,9 +203,11 @@ txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adul
 
 [3'th] TASKs:
 starting grab_cereal.sh v8.4 at Tue 2022-12-13 01:08:52 WIB
-[INFO] incrementing serial of zone-files
 [INFO] check availability zone-files
 [INFO] FOUND: 12 zone-files (complete)
+[INFO] incrementing serial of zone-files:
+rpz.adultaa rpz.adultab rpz.adultac rpz.adultad rpz.adultae rpz.adultaf
+rpz.adultag rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+
 [INFO] all serial zone-files incremented to 2022121300
 [DONE] completed IN 0m:0s:310ms
 
