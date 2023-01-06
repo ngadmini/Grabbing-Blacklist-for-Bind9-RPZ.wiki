@@ -12,7 +12,7 @@ set titlecolor red,yellow
 ```shell
 ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh 
 
-starting grab_http.sh v8.7 at Wed 2023-01-04 14:22:06 WIB
+starting grab_http.sh v8.7 at Fri 2023-01-06 18:48:47 WIB
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.252   isOK
 PREPARING TASKs: check script-pack's properties in local-host: 172.30.252.252   isOK
@@ -57,14 +57,14 @@ processing TRUST+ CATEGORY with (2) additional remote-files
     reducing: porn domains and move it's to ADULT CATEGORY                      DONE
       fixing: bads, duplicates and false entries at TRUST+                      DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 814.165 entries.
+    acquired: 817.149 entries.
 
 processing ADULT CATEGORY with (2) additional remote-files
       grab_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             DONE
       grab_6: blocklistproject.github.io/..?../porn-nl.txt                      DONE
       fixing: bads, duplicates and false entries at ADULT                       DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 5.047.004 entries.
+    acquired: 5.047.459 entries.
 
 processing REDIRECTOR CATEGORY with (2) additional remote-files
       grab_4: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
@@ -81,7 +81,7 @@ processing PUBLICITE CATEGORY with (5) additional remote-files
      grab_11: s3.amazonaws.com/..?../simple_ad.txt                              DONE
       fixing: bads, duplicates and false entries at PUBLICITE                   DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 51.124 entries.
+    acquired: 50.692 entries.
 
 processing MALWARE CATEGORY with (8) additional remote-files
       grab_2: dsi.ut-capitole.fr/..?../phishing.tar.gz                          DONE
@@ -94,35 +94,35 @@ processing MALWARE CATEGORY with (8) additional remote-files
      grab_18: raw.githubusercontent.com/..?../malware                           DONE
       fixing: bads, duplicates and false entries at MALWARE                     DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 850.485 entries.
+    acquired: 850.568 entries.
 
 processing IPV4 CATEGORY with (2) additional remote-files
      grab_19: raw.githubusercontent.com/..?../firehol_level3.netset             DONE
      grab_20: raw.githubusercontent.com/..?../malware.ip                        DONE
       fixing: bads, duplicates and false entries at IPV4                        DONE
-    acquired: 69.528 entries.
+    acquired: 68.972 entries.
 
 processing raw-domains (6 CATEGORIES) in summary:
-       adult: 5.047.004 entries
-        ipv4:    69.528 entries
-     malware:   850.485 entries
-   publicite:    51.124 entries
+       adult: 5.047.459 entries
+        ipv4:    68.972 entries
+     malware:   850.568 entries
+   publicite:    50.692 entries
   redirector:   108.770 entries
-      trust+:   814.284 entries
-       TOTAL: 6.941.195 entries
-  disk-usage:   160,793 Megabytes
+      trust+:   817.268 entries
+       TOTAL: 6.943.729 entries
+  disk-usage:   160,850 Megabytes
 
 PRUNING: sub-domains if there is an it's parent-domain and IPV4 into CIDR blocks if any
-       adult: 5.014.368 entries
-        ipv4:    57.640 entries
-     malware:   555.395 entries
-   publicite:    50.704 entries
+       adult: 5.014.777 entries
+        ipv4:    57.079 entries
+     malware:   555.592 entries
+   publicite:    50.271 entries
   redirector:   108.769 entries
-      trust+:   749.588 entries
-       TOTAL: 6.536.464 entries
-  disk-usage:   153,154 Megabytes
+      trust+:   752.547 entries
+       TOTAL: 6.539.035 entries
+  disk-usage:   153,211 Megabytes
 
-[DONE] completed IN 1m:48s:538ms
+[DONE] completed IN 1m:58s:187ms
 [WARN] there are still remaining duplicate entries between CATEGORIES
 [HINT] consider continue to next TASKs
 you have 4 options to proceed to the next task:
@@ -146,7 +146,7 @@ CONTINUED to : 1) eliminating duplicate entries between CATEGORY
 Performing tasks based on 4'th options ...
 
 [1'st] TASKs:
-starting grab_duplic.sh v8.7 at Wed 2023-01-04 14:24:21 WIB
+starting grab_duplic.sh v8.7 at Fri 2023-01-06 18:51:16 WIB
 [INFO] eliminating duplicate entries between CATEGORY
 [INFO] FOUND 6 CATEGORIES: adult ipv4 malware publicite redirector trust+
 eliminating duplicate entries based on ADULT
@@ -168,64 +168,64 @@ eliminating duplicate entries based on REDIRECTOR
 eliminating duplicate entries based on TRUST+           do nothing
 
 [INFO] deduplicating raw-domains (6 CATEGORIES) in summary:
-       adult: 5.014.368 entries
-        ipv4:    57.640 entries
-     malware:   521.807 entries
-   publicite:    39.445 entries
+       adult: 5.014.777 entries
+        ipv4:    57.079 entries
+     malware:   522.005 entries
+   publicite:    39.015 entries
   redirector:   107.216 entries
-      trust+:   725.996 entries
-       TOTAL: 6.466.472 entries
-  disk-usage:   151,923 Megabytes
-[DONE] completed IN 0m:10s:849ms
+      trust+:   728.927 entries
+       TOTAL: 6.469.019 entries
+  disk-usage:   151,980 Megabytes
+[DONE] completed IN 0m:11s:727ms
 
 
 [2'nd] TASKs:
-starting grab_build.sh v8.7 at Wed 2023-01-04 14:24:32 WIB
-[INFO] splitting txt.adult to 716.339 lines/sub-category:
+starting grab_build.sh v8.7 at Fri 2023-01-06 18:51:27 WIB
+[INFO] splitting txt.adult to 716.397 lines/sub-category:
 txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adultag 
 [INFO] rewriting all CATEGORIES to RPZ format
-    rewriting txt.adultaa to db.adultaa       :  1.432.680 entries
-    rewriting txt.adultab to db.adultab       :  1.432.680 entries
-    rewriting txt.adultac to db.adultac       :  1.432.680 entries
-    rewriting txt.adultad to db.adultad       :  1.432.680 entries
-    rewriting txt.adultae to db.adultae       :  1.432.680 entries
-    rewriting txt.adultaf to db.adultaf       :  1.432.680 entries
-    rewriting txt.adultag to db.adultag       :  1.432.670 entries
-    rewriting txt.ipv4 to db.ipv4             :     57.642 entries
-    rewriting txt.malware to db.malware       :  1.043.616 entries
-    rewriting txt.publicite to db.publicite   :     78.892 entries
+    rewriting txt.adultaa to db.adultaa       :  1.432.796 entries
+    rewriting txt.adultab to db.adultab       :  1.432.796 entries
+    rewriting txt.adultac to db.adultac       :  1.432.796 entries
+    rewriting txt.adultad to db.adultad       :  1.432.796 entries
+    rewriting txt.adultae to db.adultae       :  1.432.796 entries
+    rewriting txt.adultaf to db.adultaf       :  1.432.796 entries
+    rewriting txt.adultag to db.adultag       :  1.432.792 entries
+    rewriting txt.ipv4 to db.ipv4             :     57.081 entries
+    rewriting txt.malware to db.malware       :  1.044.012 entries
+    rewriting txt.publicite to db.publicite   :     78.032 entries
     rewriting txt.redirector to db.redirector :    214.434 entries
-    rewriting txt.trust+ to db.trust+         :  1.451.994 entries
-                                        TOTAL : 12.875.328 entries
-                                   disk-usage :    413,845 Megabytes
-[DONE] completed IN 0m:8s:45ms
+    rewriting txt.trust+ to db.trust+         :  1.457.856 entries
+                                        TOTAL : 12.880.983 entries
+                                   disk-usage :    414,012 Megabytes
+[DONE] completed IN 0m:12s:71ms
 
 
 [3'th] TASKs:
-starting grab_cereal.sh v8.7 at Wed 2023-01-04 14:24:40 WIB
+starting grab_cereal.sh v8.7 at Fri 2023-01-06 18:51:40 WIB
 [INFO] check availability zone-files: FOUND 12 zone-files (complete)
 [INFO] incrementing serial of zone-files:
 rpz.adultaa rpz.adultab rpz.adultac rpz.adultad rpz.adultae rpz.adultaf
 rpz.adultag rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+                                                              
-[INFO] all serial zone-files incremented to 2023010400
-[DONE] completed IN 0m:0s:420ms
+[INFO] all serial zone-files incremented to 2023010604
+[DONE] completed IN 0m:0s:753ms
 
 
 [4'th] TASKs:
-starting grab_rsync.sh v8.7 at Wed 2023-01-04 14:24:40 WIB
+starting grab_rsync.sh v8.7 at Fri 2023-01-06 18:51:40 WIB
 [INFO] check availability: RPZ-dBase and zone-files in local-host: 172.30.252.252           isOK
 [INFO] check availability remote-host: rpz.warnet-ersa.net                                  isUP
 [INFO] check passwordless ssh compatibility: rpz.warnet-ersa.net                            isOK
 [INFO] check availability: /etc/bind/zones-rpz in rpz.warnet-ersa.net                       isOK
 [INFO] check required debian-packages in rpz.warnet-ersa.net                                isOK
-[INFO] archiving stale RPZ-dBase in rpz.warnet-ersa.net:/home/rpz-20230104-142442.tar.gz    DONE
-[HINT] extract with: 'unpigz -v /home/rpz-20230104-142442.tar.gz'
-followed by 'tar -xvf /home/rpz-20230104-142442.tar'
+[INFO] archiving stale RPZ-dBase in rpz.warnet-ersa.net:/home/rpz-20230106-185141.tar.gz    DONE
+[HINT] extract with: 'unpigz -v /home/rpz-20230106-185141.tar.gz'
+followed by 'tar -xvf /home/rpz-20230106-185141.tar'
 [INFO] find and remove old RPZ-dBase archive in rpz.warnet-ersa.net:/home                   DONE
 [INFO] syncronizing the latest RPZ-dBase to rpz.warnet-ersa.net:/etc/bind/zones-rpz         DONE
-[WARN] remote-host: rpz.warnet-ersa.net has scheduled to reboot at 02:29:40 PM WIB
+[WARN] remote-host: rpz.warnet-ersa.net has scheduled to reboot at 06:56:40 PM WIB
 [HINT] use 'shutdown -c' at host: rpz.warnet-ersa.net to abort
-[DONE] completed IN 0m:7s:871ms
+[DONE] completed IN 0m:7s:873ms
 
 TASKs based on 4'th options: DONE
 bye!
