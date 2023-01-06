@@ -12,7 +12,7 @@ set titlecolor red,yellow
 ```shell
 ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh 
 
-starting grab_http.sh v8.7 at Fri 2023-01-06 18:48:47 WIB
+starting grab_http.sh v8.8 at Fri 2023-01-06 18:48:47 WIB
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.252   isOK
 PREPARING TASKs: check script-pack's properties in local-host: 172.30.252.252   isOK
@@ -146,7 +146,7 @@ CONTINUED to : 1) eliminating duplicate entries between CATEGORY
 Performing tasks based on 4'th options ...
 
 [1'st] TASKs:
-starting grab_duplic.sh v8.7 at Fri 2023-01-06 18:51:16 WIB
+starting grab_duplic.sh v8.8 at Fri 2023-01-06 18:51:16 WIB
 [INFO] eliminating duplicate entries between CATEGORY
 [INFO] FOUND 6 CATEGORIES: adult ipv4 malware publicite redirector trust+
 eliminating duplicate entries based on ADULT
@@ -180,7 +180,7 @@ eliminating duplicate entries based on TRUST+           do nothing
 
 
 [2'nd] TASKs:
-starting grab_build.sh v8.7 at Fri 2023-01-06 18:51:27 WIB
+starting grab_build.sh v8.8 at Fri 2023-01-06 18:51:27 WIB
 [INFO] splitting txt.adult to 716.397 lines/sub-category:
 txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adultag 
 [INFO] rewriting all CATEGORIES to RPZ format
@@ -202,7 +202,7 @@ txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adul
 
 
 [3'th] TASKs:
-starting grab_cereal.sh v8.7 at Fri 2023-01-06 18:51:40 WIB
+starting grab_cereal.sh v8.8 at Fri 2023-01-06 18:51:40 WIB
 [INFO] check availability zone-files: FOUND 12 zone-files (complete)
 [INFO] incrementing serial of zone-files:
 rpz.adultaa rpz.adultab rpz.adultac rpz.adultad rpz.adultae rpz.adultaf
@@ -212,7 +212,7 @@ rpz.adultag rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+
 
 
 [4'th] TASKs:
-starting grab_rsync.sh v8.7 at Fri 2023-01-06 18:51:40 WIB
+starting grab_rsync.sh v8.8 at Fri 2023-01-06 18:51:40 WIB
 [INFO] check availability: RPZ-dBase and zone-files in local-host: 172.30.252.252           isOK
 [INFO] check availability remote-host: rpz.warnet-ersa.net                                  isUP
 [INFO] check passwordless ssh compatibility: rpz.warnet-ersa.net                            isOK
