@@ -10,9 +10,11 @@
 below, some variables you have to change and do not leave one of the following variables undefined.
 ```shell
       HOST=rpz.warnet-ersa.net
+      REGEX=4
       RNDC_RELOAD=yes
       RPZ_DOM=CNAME .
       RPZ_IPV=rpz-nsip CNAME .
+      URLS=22
       ZONE_DIR=/etc/bind/zones-rpz
 ```
 ### Check rsync and pigz installed at your BIND9-server
