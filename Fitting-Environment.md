@@ -7,7 +7,7 @@
      ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
 ```
 ### Modify grab_config to Your BIND9-server environment
-below, some variables you have to change and do not leave one of the following variables undefined.
+below, some variables in file `grab_config` you can change and do not leave one of the following variables undefined.
 ```shell
       HOST=rpz.warnet-ersa.net
       REGEX=4
