@@ -17,7 +17,7 @@ below, some variables in file `grab_config` you can change and do not leave one 
       URLS=22
       ZONE_DIR=/etc/bind/zones-rpz
 ```
-THEN/OR make them as default value at file `grab_library`
+then make them as default values at file `grab_library`
 ```shell
      ~$ nano +$(grep -n 'f_dft()' grab_library | cut -d: -f1) grab_library
      f_dft() {   # define default values in grab_config
