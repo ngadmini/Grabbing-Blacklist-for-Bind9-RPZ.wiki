@@ -17,6 +17,11 @@ below, some variables in file `grab_config` you can change and do not leave one 
       URLS=22
       ZONE_DIR=/etc/bind/zones-rpz
 ```
+THEN/OR make them as default value at file `grab_library`
+```shell
+     ~$ nano +$(grep -n 'f_dft()' grab_library | cut -d: -f1) grab_library
+```
+
 ### Check rsync and pigz installed at your BIND9-server
 ```shell
      #package required
