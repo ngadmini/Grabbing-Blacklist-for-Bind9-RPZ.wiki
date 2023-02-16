@@ -20,6 +20,16 @@ below, some variables in file `grab_config` you can change and do not leave one 
 THEN/OR make them as default value at file `grab_library`
 ```shell
      ~$ nano +$(grep -n 'f_dft()' grab_library | cut -d: -f1) grab_library
+     f_dft() {   # define default values in grab_config
+        printf "${_inf} forking ${_CYN} with default configurations\n" "${_foo}"
+        : "${HOST:=rpz.warnet-ersa.net}"         # or ip-address
+        : "${REGEX:=4}"                          # fixed number of lines grab_regex
+        : "${RNDC_RELOAD:=no}"                   # yes OR no
+        : "${RPZ_DOM:=CNAME .}"                  # rpz policy
+        : "${RPZ_IPV:=rpz-nsip CNAME .}"         #+
+        : "${URLS:=22}"                          # fixed number of lines grab_urls
+        : "${ZONE_DIR:=/etc/bind/zones-rpz}"     # target dir for rsync
+     }
 ```
 
 ### Check rsync and pigz installed at your BIND9-server
