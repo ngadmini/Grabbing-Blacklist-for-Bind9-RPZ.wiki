@@ -104,7 +104,7 @@ processing IPV4 CATEGORY with (2) additional remote-files
 
 PRUNING: sub-domains if parent-domain exist in the current CATEGORY
          AND pruning ipv4 by turning sub-nets to CIDR blocks
-SUMMARY: processing domains source-list (6 CATEGORIES)
+SUMMARY:
        adult: 5.013.681 entries
         ipv4:    55.207 entries
      malware:   557.260 entries
