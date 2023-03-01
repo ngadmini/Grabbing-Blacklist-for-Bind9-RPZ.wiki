@@ -10,9 +10,7 @@ set titlecolor red,yellow
 ```
 ## The Output Display
 ```shell
-ngadimin@Q4OS:~/Documents/rpz_workdir$ ./grab_http.sh 
-
-starting grab_http.sh v9.4 at Wed 2023-03-01 07:04:09 WIB
+starting grab_http.sh v9.4 at Wed 2023-03-01 22:26:00 WIB
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.251   isOK
 PREPARING TASKs: check script-pack's properties in local-host: 172.30.252.251   isOK
@@ -94,38 +92,30 @@ processing MALWARE CATEGORY with (8) additional remote-files
      grab_18: raw.githubusercontent.com/..?../malware                           DONE
       fixing: bads, duplicates and false entries at MALWARE                     DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 815.597 entries.
+    acquired: 816.098 entries.
 
 processing IPV4 CATEGORY with (2) additional remote-files
      grab_19: raw.githubusercontent.com/..?../firehol_level3.netset             DONE
      grab_20: raw.githubusercontent.com/..?../malware.ip                        DONE
       fixing: bads, duplicates and false entries at IPV4                        DONE
-    acquired: 67.104 entries.
+    acquired: 67.077 entries.
 
-processing raw-domains (6 CATEGORIES) in summary:
-       adult: 5.046.680 entries
-        ipv4:    67.104 entries
-     malware:   815.597 entries
-   publicite:    52.847 entries
-  redirector:   108.711 entries
-      trust+:   851.419 entries
-       TOTAL: 6.942.358 entries
-  disk-usage:   161,124 Megabytes
-
-PRUNING: sub-domains if parent-domain exist in the current CATEGORY and IPV4 into CIDR blocks
+PRUNING: sub-domains if parent-domain exist in the current CATEGORY
+         AND pruning ipv4 by turning sub-nets to CIDR blocks
+SUMMARY:
        adult: 5.013.681 entries
-        ipv4:    55.232 entries
-     malware:   556.764 entries
+        ipv4:    55.207 entries
+     malware:   557.260 entries
    publicite:    52.416 entries
   redirector:   108.710 entries
       trust+:   785.307 entries
-       TOTAL: 6.572.110 entries
-  disk-usage:   153,987 Megabytes
+       TOTAL: 6.572.581 entries
+  disk-usage:   153,998 Megabytes
 
-[DONE] completed IN 3m:25s:817ms
+[DONE] completed IN 3m:13s:489ms
 [WARN] there are still remaining :
-[x] duplicate entries across CATEGORIES
-[x] sub-domains and it's parent-domain exist across CATEGORIES
+   - duplicate entries across CATEGORIES
+   - sub-domain and it's parent-domain exist across CATEGORIES
 [HINT] consider continue to next TASKs
 you have 4 options to proceed to the next task:
    1) remove [duplicate] and [sub-domains if parent-domain exist] across CATEGORIES
@@ -149,7 +139,7 @@ CONTINUED to :
 PERFORMING TASKs: based on 4'th options ...
 
 [1'st] TASKs:
-starting grab_duplic.sh v9.4 at Wed 2023-03-01 07:07:45 WIB
+starting grab_duplic.sh v9.4 at Wed 2023-03-01 22:30:20 WIB
 [INFO] eliminating duplicate entries across CATEGORIES
 [INFO] FOUND 6 CATEGORIES: adult ipv4 malware publicite redirector trust+
 eliminating duplicate entries based on ADULT
@@ -170,21 +160,28 @@ eliminating duplicate entries based on REDIRECTOR
    STEP 4.5 = deduplicating trust+ entries              DONE
 eliminating duplicate entries based on TRUST+           do nothing
 
-[INFO] pruning sub-domain entries across CATEGORIES if parent domain exist   DONE
+[INFO] pruning sub-domain entries across CATEGORIES
+   pruning sub-domain entries: ADULT category           DONE
+   pruning sub-domain entries: IPV4 category            SKIP
+   pruning sub-domain entries: MALWARE category         DONE
+   pruning sub-domain entries: PUBLICITE category       DONE
+   pruning sub-domain entries: REDIRECTOR category      DONE
+   pruning sub-domain entries: TRUST+ category          DONE
+
 [INFO] deduplicating and pruning sub-domains in summary:
        adult: 4.996.004 entries
-        ipv4:    55.232 entries
-     malware:   517.142 entries
-   publicite:    41.310 entries
+        ipv4:    55.207 entries
+     malware:   517.637 entries
+   publicite:    41.311 entries
   redirector:   106.947 entries
       trust+:   757.669 entries
-       TOTAL: 6.474.304 entries
-  disk-usage:   152,088 Megabytes
-[DONE] completed IN 1m:2s:69ms
+       TOTAL: 6.474.775 entries
+  disk-usage:   152,099 Megabytes
+[DONE] completed IN 1m:0s:647ms
 
 
 [2'nd] TASKs:
-starting grab_build.sh v9.4 at Wed 2023-03-01 07:08:47 WIB
+starting grab_build.sh v9.4 at Wed 2023-03-01 22:31:20 WIB
 [INFO] splitting adult CATEGORY to 713.715 lines/sub-category:
 txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adultag 
 [INFO] rewriting all domains to RPZ format-entry
@@ -195,42 +192,43 @@ txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adul
     rewriting txt.adultae to db.adultae       :  1.427.430 entries
     rewriting txt.adultaf to db.adultaf       :  1.427.430 entries
     rewriting txt.adultag to db.adultag       :  1.427.428 entries
-    rewriting txt.ipv4 to db.ipv4             :     55.232 entries
-    rewriting txt.malware to db.malware       :  1.034.284 entries
-    rewriting txt.publicite to db.publicite   :     82.620 entries
+    rewriting txt.ipv4 to db.ipv4             :     55.207 entries
+    rewriting txt.malware to db.malware       :  1.035.274 entries
+    rewriting txt.publicite to db.publicite   :     82.622 entries
     rewriting txt.redirector to db.redirector :    213.894 entries
     rewriting txt.trust+ to db.trust+         :  1.515.338 entries
-                                        TOTAL : 12.893.424 entries
-                                   disk-usage :    414,353 Megabytes
-[DONE] completed IN 0m:8s:320ms
+                                        TOTAL : 12.894.391 entries
+                                   disk-usage :    414,384 Megabytes
+[DONE] completed IN 0m:8s:966ms
 
 
 [3'th] TASKs:
-starting grab_cereal.sh v9.4 at Wed 2023-03-01 07:08:55 WIB
+starting grab_cereal.sh v9.4 at Wed 2023-03-01 22:31:29 WIB
 [INFO] check availability zone-files: FOUND 12 zone-files (complete)
 [INFO] incrementing serial of zone-files:
 rpz.adultaa rpz.adultab rpz.adultac rpz.adultad rpz.adultae rpz.adultaf
 rpz.adultag rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+                                                                          
-[INFO] all serial of zone-files incremented to 2023030102
-[DONE] completed IN 0m:0s:325ms
+[INFO] all serial of zone-files incremented to 2023030104
+[DONE] completed IN 0m:0s:451ms
 
 
 [4'th] TASKs:
-starting grab_rsync.sh v9.4 at Wed 2023-03-01 07:08:55 WIB
+starting grab_rsync.sh v9.4 at Wed 2023-03-01 22:31:29 WIB
 [INFO] check availability: RPZ-dBase and zone-files in local-host: 172.30.252.251           isOK
 [INFO] check availability remote-host: rpz.warnet-ersa.net                                  isUP
 [INFO] check passwordless ssh compatibility: rpz.warnet-ersa.net                            isOK
 [INFO] check availability: /etc/bind/zones-rpz in rpz.warnet-ersa.net                       isOK
 [INFO] check required debian-packages in rpz.warnet-ersa.net                                isOK
-[INFO] archiving stale RPZ-dBase in rpz.warnet-ersa.net:/home/rpz-20230301-070857.tar.gz    DONE
-[HINT] extract with: 'unpigz -v /home/rpz-20230301-070857.tar.gz'
-followed by 'tar -xvf /home/rpz-20230301-070857.tar'
+[INFO] archiving stale RPZ-dBase in rpz.warnet-ersa.net:/home/rpz-20230301-223131.tar.gz    DONE
+[HINT] extract with: 'unpigz -v /home/rpz-20230301-223131.tar.gz'
+followed by 'tar -xvf /home/rpz-20230301-223131.tar'
 [INFO] find and remove old RPZ-dBase archive in rpz.warnet-ersa.net:/home                   DONE
 [INFO] syncronizing the latest RPZ-dBase to rpz.warnet-ersa.net:/etc/bind/zones-rpz         DONE
-[WARN] remote-host: rpz.warnet-ersa.net has scheduled to reboot at 07:14:02 AM WIB
+[WARN] remote-host: rpz.warnet-ersa.net has scheduled to reboot at 10:36:37 PM WIB
 [HINT] use 'shutdown -c' at host: rpz.warnet-ersa.net to abort
-[DONE] completed IN 0m:7s:92ms
+[DONE] completed IN 0m:7s:760ms
 
 TASKs based on 4'th options: DONE
 bye!
 ```
+
