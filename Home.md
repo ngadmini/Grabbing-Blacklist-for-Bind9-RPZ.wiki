@@ -10,6 +10,8 @@ set titlecolor red,yellow
 ```
 ## The Output Display
 ```shell
+ngadimin@Q4OS:~/Documents/rpz_9.x$ ./grab_http.sh
+
 starting grab_http.sh v9.4 at Wed 2023-03-01 22:26:00 WIB
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.251   isOK
@@ -102,7 +104,7 @@ processing IPV4 CATEGORY with (2) additional remote-files
 
 PRUNING: sub-domains if parent-domain exist in the current CATEGORY
          AND pruning ipv4 by turning sub-nets to CIDR blocks
-SUMMARY:
+SUMMARY: processing domains source-list (6 CATEGORIES)
        adult: 5.013.681 entries
         ipv4:    55.207 entries
      malware:   557.260 entries
@@ -231,4 +233,3 @@ followed by 'tar -xvf /home/rpz-20230301-223131.tar'
 TASKs based on 4'th options: DONE
 bye!
 ```
-
