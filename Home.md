@@ -14,7 +14,6 @@ ngadimin@Q4OS:~/Documents/rpz_9.x$ ./grab_http.sh
 
 starting grab_http.sh v9.5 at Thu 2023-03-02 23:21:39 WIB
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
-PREPARING TASKs: check configuration at file: grab_config                       isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.251   isOK
 PREPARING TASKs: check script-pack's property in local-host: 172.30.252.251     isOK
 PREPARING TASKs: check availability of sources-list (as listed in grab_urls)
@@ -181,7 +180,6 @@ pruning duplicate entries based on TRUST+               do nothing
 [DONE] completed IN 1m:8s:354ms
 
 
-
 [2'nd] TASKs:
 starting grab_build.sh v9.5 at Thu 2023-03-02 23:24:04 WIB
 [INFO] splitting adult CATEGORY to 714.285 lines/sub-category:
@@ -212,7 +210,6 @@ rpz.adultaa rpz.adultab rpz.adultac rpz.adultad rpz.adultae rpz.adultaf
 rpz.adultag rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+                                                                          
 [INFO] all serial of zone-files incremented to 2023030201
 [DONE] completed IN 0m:0s:436ms
-
 
 
 [4'th] TASKs:
