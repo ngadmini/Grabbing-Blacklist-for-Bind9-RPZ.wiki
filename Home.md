@@ -180,7 +180,7 @@ pruning duplicate entries based on TRUST+               do nothing
   disk-usage:   148,586 Megabytes
 [DONE] completed IN 1m:8s:354ms
 
-isOK
+
 
 [2'nd] TASKs:
 starting grab_build.sh v9.5 at Thu 2023-03-02 23:24:04 WIB
@@ -213,7 +213,7 @@ rpz.adultag rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+
 [INFO] all serial of zone-files incremented to 2023030201
 [DONE] completed IN 0m:0s:436ms
 
-isOK
+
 
 [4'th] TASKs:
 starting grab_rsync.sh v9.5 at Thu 2023-03-02 23:24:15 WIB
