@@ -141,7 +141,7 @@ PERFORMING TASKs: based on 4'th options ...
 [1'st] TASKs:
 starting grab_duplic.sh v9.5 at Sat 2023-03-04 07:19:54 WIB
 [INFO] FOUND 6 CATEGORIES: adult ipv4 malware publicite redirector trust+
-[INFO] prune duplicate and sub-domains (if parent-domain exist) across CATEGORIES
+[PRUNE] duplicate entries across CATEGORIES
 pruning duplicate entries based on ADULT
    STEP 0.1 = deduplicating ipv4 entries                SKIP
    STEP 0.2 = deduplicating malware entries             DONE
@@ -160,13 +160,13 @@ pruning duplicate entries based on REDIRECTOR
    STEP 4.5 = deduplicating trust+ entries              DONE
 pruning duplicate entries based on TRUST+               do nothing
 
-[PREPARING] pruning sub-domain across CATEGORIES        isOK
-   pruning sub-domain entries: ADULT category           DONE
-   pruning sub-domain entries: IPV4 category            DONE
-   pruning sub-domain entries: MALWARE category         DONE
-   pruning sub-domain entries: PUBLICITE category       DONE
-   pruning sub-domain entries: REDIRECTOR category      DONE
-   pruning sub-domain entries: TRUST+ category          DONE
+[PRUNE] sub-domains across CATEGORIES                   DONE
+   retrieve pruned sub-domains to: ADULT category       DONE
+   retrieve pruned sub-domains to: IPV4 category        DONE
+   retrieve pruned sub-domains to: MALWARE category     DONE
+   retrieve pruned sub-domains to: PUBLICITE category   DONE
+   retrieve pruned sub-domains to: REDIRECTOR category  DONE
+   retrieve pruned sub-domains to: TRUST+ category      DONE
 
 [INFO] deduplicating and pruning sub-domains in summary:
        adult: 5.000.397 entries
