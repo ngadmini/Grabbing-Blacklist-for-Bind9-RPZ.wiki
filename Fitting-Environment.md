@@ -32,13 +32,13 @@ then make them as default values at file `grab_library`
      }
 ```
 
-### Check rsync and pigz installed at your BIND9-server
+### Check rsync installed at your BIND9-server
 ```shell
      #package required
-     ~$ apt policy pigz rsync
+     ~$ apt policy rsync
 
      #IF not, install with
-     ~$ apt install -y pigz rsync
+     ~$ apt install -y rsync
 ```
 ### Change Your BIND9-server directory structure
 
