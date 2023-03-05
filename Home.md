@@ -13,6 +13,7 @@ set titlecolor red,yellow
 ngadimin@Q4OS:~/Documents/rpz_9.x$ ./grab_http.sh
 
 starting grab_http.sh v9.5 at Sat 2023-03-04 07:18:35 WIB
+PREPARING TASKs: check availability configuration file                          isOK
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.251   isOK
 PREPARING TASKs: check script-pack's property in local-host: 172.30.252.251     isOK
@@ -182,6 +183,7 @@ pruning duplicate entries based on TRUST+               do nothing
 
 [2'nd] TASKs:
 starting grab_build.sh v9.5 at Sat 2023-03-04 07:20:56 WIB
+PREPARING TASKs: check availability configuration file                          isOK
 [INFO] splitting adult CATEGORY to 714.343 lines/sub-category:
 txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adultag 
 [INFO] rewriting all domains to RPZ format-entry
@@ -204,7 +206,8 @@ txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adul
 
 [3'th] TASKs:
 starting grab_cereal.sh v9.5 at Sat 2023-03-04 07:21:04 WIB
-[INFO] check availability zone-files: FOUND 12 zone-files (complete)
+[INFO] check availability configuration file                            isOK
+[INFO] check availability zone-files: FOUND 12 zone-files               isOK
 [INFO] incrementing serial of zone-files:
 rpz.adultaa rpz.adultab rpz.adultac rpz.adultad rpz.adultae rpz.adultaf
 rpz.adultag rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+                                                                          
@@ -214,6 +217,7 @@ rpz.adultag rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+
 
 [4'th] TASKs:
 starting grab_rsync.sh v9.5 at Sat 2023-03-04 07:21:04 WIB
+[INFO] check availability configuration file                                                isOK
 [INFO] check availability: RPZ-dBase and zone-files in local-host: 172.30.252.251           isOK
 [INFO] check availability remote-host: rpz.warnet-ersa.net                                  isUP
 [INFO] check passwordless ssh compatibility: rpz.warnet-ersa.net                            isOK
