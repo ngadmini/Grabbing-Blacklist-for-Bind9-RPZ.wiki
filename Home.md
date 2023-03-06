@@ -161,13 +161,13 @@ pruning duplicate entries based on REDIRECTOR
    STEP 4.5 = deduplicating trust+ entries              DONE
 pruning duplicate entries based on TRUST+               do nothing
 
-[PRUNE] sub-domains across CATEGORIES                   DONE
-   retrieve pruned sub-domains to: ADULT category       DONE
-   retrieve pruned sub-domains to: IPV4 category        DONE
-   retrieve pruned sub-domains to: MALWARE category     DONE
-   retrieve pruned sub-domains to: PUBLICITE category   DONE
-   retrieve pruned sub-domains to: REDIRECTOR category  DONE
-   retrieve pruned sub-domains to: TRUST+ category      DONE
+[PRUNE] sub-domains if parent domain exist across CATEGORIES   DONE
+   send back pruned sub-domains to: ADULT category             DONE
+   send back pruned ipv4-addresses to: IPV4 category           DONE
+   send back pruned sub-domains to: MALWARE category           DONE
+   send back pruned sub-domains to: PUBLICITE category         DONE
+   send back pruned sub-domains to: REDIRECTOR category        DONE
+   send back pruned sub-domains to: TRUST+ category            DONE
 
 [INFO] deduplicating and pruning sub-domains in summary:
        adult: 5.000.397 entries
