@@ -212,7 +212,7 @@ starting grab_rsync.sh v9.6 at Tue 2023-03-14 20:52:57 WIB
 [INFO] check availability remote-host: rpz.warnet-ersa.net                                  isUP
 [INFO] check passwordless ssh compatibility: rpz.warnet-ersa.net                            isOK
 [INFO] check availability: /etc/bind/zones-rpz in rpz.warnet-ersa.net                       isOK
-[INFO] check required debian-packages in rpz.warnet-ersa.net\n                              isOK
+[INFO] check required debian-packages in rpz.warnet-ersa.net                                isOK
 [INFO] archiving stale RPZ-dBase in rpz.warnet-ersa.net:/home/rpz-20230314-205258.tar.gz    DONE
 [INFO] find and remove old RPZ-dBase archive in rpz.warnet-ersa.net:/home                   DONE
 [INFO] syncronizing the latest RPZ-dBase to rpz.warnet-ersa.net:/etc/bind/zones-rpz         DONE
