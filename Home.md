@@ -10,7 +10,7 @@ set titlecolor red,yellow
 ```
 ## The Output Display
 ```shell
-starting grab_http.sh v9.6 at Thu 2023-03-16 19:34:42 WIB
+starting grab_http.sh v9.7 at Thu 2023-03-16 23:47:56 WIB
 PREPARING TASKs: check availability configuration file                          isOK
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.251   isOK
@@ -35,9 +35,7 @@ PREPARING TASKs: check availability of sources-urls (as listed in grab_urls)
       url_16: blocklistproject.github.io/..?../malware-nl.txt                   isUP
       url_17: blocklistproject.github.io/..?../ransomware-nl.txt                isUP
       url_18: raw.githubusercontent.com/..?../malware                           isUP
-      url_19: raw.githubusercontent.com/..?../firehol_level3.netset             isUP
-      url_20: raw.githubusercontent.com/..?../malware.ip                        isUP
-      url_21: gist.githubusercontent.com/..?../raw                              isUP
+      url_19: gist.githubusercontent.com/..?../raw                              isUP
 ------------------------------
 All URLs of sources-url(s) isUP.
 
@@ -93,25 +91,23 @@ processing MALWARE CATEGORY with (8) additional sources-url(s)
      grab_18: raw.githubusercontent.com/..?../malware                           DONE
       fixing: bads, duplicates and false entries at MALWARE                     DONE
       moving: IP-address entries into IPV4 CATEGORY                             DONE
-    acquired: 819.487 entries.
+    acquired: 819.544 entries.
 
 processing IPV4 CATEGORY with (2) additional sources-url(s)
-     grab_19: raw.githubusercontent.com/..?../firehol_level3.netset             DONE
-     grab_20: raw.githubusercontent.com/..?../malware.ip                        DONE
       fixing: bads, duplicates and false entries at IPV4                        DONE
-    acquired: 67.793 entries.
+    acquired: 28.888 entries.
 
 processing sources-urls (6 CATEGORIES) in summary:
        adult: 5.048.041 entries
-        ipv4:    67.793 entries
-     malware:   819.487 entries
+        ipv4:    28.888 entries
+     malware:   819.544 entries
    publicite:    53.094 entries
   redirector:   108.710 entries
       trust+:   860.943 entries
-       TOTAL: 6.958.068 entries
-  disk-usage:   161,393 Megabytes
+       TOTAL: 6.919.220 entries
+  disk-usage:    160,75 Megabytes
 
-[DONE] completed IN 1m:31s:883ms
+[DONE] completed IN 1m:34s:180ms
 [WARN] there are still remaining :
    - duplicate entries across CATEGORIES
    - sub-domains and it's parent-domain exist across CATEGORIES
@@ -139,7 +135,7 @@ CONTINUED to :
 PERFORMING TASKs: based on 4'th options ...
 
 [1'st] TASKs:
-starting grab_duplic.sh v9.6 at Thu 2023-03-16 19:37:26 WIB
+starting grab_duplic.sh v9.7 at Thu 2023-03-16 23:50:03 WIB
 [INFO] FOUND 6 CATEGORIES: adult ipv4 malware publicite redirector trust+
 [PRUNE] duplicate entries across CATEGORIES
 pruning duplicate entries based on ADULT
@@ -162,18 +158,18 @@ pruning duplicate entries based on TRUST+               do nothing
 
 [PRUNE] IPV4 and sub-domains if parent domain exist across CATEGORIES  DONE
    turn-back pruned sub-domains to ADULT category       : 5.001.219 entries
-   turn-back pruned ipv4-addresses to IPV4 category     :    55.895 entries
-   turn-back pruned sub-domains to MALWARE category     :   319.672 entries
+   turn-back pruned ipv4-addresses to IPV4 category     :    17.107 entries
+   turn-back pruned sub-domains to MALWARE category     :   319.729 entries
    turn-back pruned sub-domains to PUBLICITE category   :    42.249 entries
    turn-back pruned sub-domains to REDIRECTOR category  :   107.047 entries
    turn-back pruned sub-domains to TRUST+ category      :   767.178 entries
-                                                   TOTAL: 6.293.260 entries
-                                              disk-usage:   148,898 Megabytes
-[DONE] completed IN 1m:14s:620ms
+                                                   TOTAL: 6.254.529 entries
+                                              disk-usage:   148,258 Megabytes
+[DONE] completed IN 1m:13s:691ms
 
 
 [2'nd] TASKs:
-starting grab_build.sh v9.6 at Thu 2023-03-16 19:38:41 WIB
+starting grab_build.sh v9.7 at Thu 2023-03-16 23:51:17 WIB
 PREPARING TASKs: check availability configuration file                          isOK
 [INFO] splitting adult CATEGORY to 714.460 lines/sub-category:
 txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adultag 
@@ -185,41 +181,41 @@ txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adul
     rewriting txt.adultae to db.adultae       :  1.428.920 entries
     rewriting txt.adultaf to db.adultaf       :  1.428.920 entries
     rewriting txt.adultag to db.adultag       :  1.428.918 entries
-    rewriting txt.ipv4 to db.ipv4             :     55.895 entries
-    rewriting txt.malware to db.malware       :    639.344 entries
+    rewriting txt.ipv4 to db.ipv4             :     17.107 entries
+    rewriting txt.malware to db.malware       :    639.458 entries
     rewriting txt.publicite to db.publicite   :     84.498 entries
     rewriting txt.redirector to db.redirector :    214.094 entries
     rewriting txt.trust+ to db.trust+         :  1.534.356 entries
-                                        TOTAL : 12.530.673 entries
-                                   disk-usage :    404,855 Megabytes
-[DONE] completed IN 0m:7s:818ms
+                                        TOTAL : 12.491.999 entries
+                                   disk-usage :    403,587 Megabytes
+[DONE] completed IN 0m:7s:909ms
 
 
 [3'th] TASKs:
-starting grab_cereal.sh v9.6 at Thu 2023-03-16 19:38:49 WIB
+starting grab_cereal.sh v9.7 at Thu 2023-03-16 23:51:25 WIB
 [INFO] check availability configuration file                            isOK
 [INFO] check availability zone-files: FOUND 12 zone-files               isOK
 [INFO] incrementing serial of zone-files:
 rpz.adultaa rpz.adultab rpz.adultac rpz.adultad rpz.adultae rpz.adultaf
 rpz.adultag rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+                                                                          
-[INFO] all serial of zone-files incremented to 2023031600
-[DONE] completed IN 0m:0s:362ms
+[INFO] all serial of zone-files incremented to 2023031602
+[DONE] completed IN 0m:0s:366ms
 
 
 [4'th] TASKs:
-starting grab_rsync.sh v9.6 at Thu 2023-03-16 19:38:49 WIB
+starting grab_rsync.sh v9.7 at Thu 2023-03-16 23:51:25 WIB
 [INFO] check availability configuration file                                                isOK
 [INFO] check availability: RPZ-dBase and zone-files in local-host: 172.30.252.251           isOK
 [INFO] check availability remote-host: rpz.warnet-ersa.net                                  isUP
 [INFO] check passwordless ssh compatibility: rpz.warnet-ersa.net                            isOK
 [INFO] check availability: /etc/bind/zones-rpz in rpz.warnet-ersa.net                       isOK
 [INFO] check required debian-packages in rpz.warnet-ersa.net                                isOK
-[INFO] archiving stale RPZ-dBase in rpz.warnet-ersa.net:/home/rpz-20230316-193850.tar.gz    DONE
+[INFO] archiving stale RPZ-dBase in rpz.warnet-ersa.net:/home/rpz-20230316-235127.tar.gz    DONE
 [INFO] find and remove old RPZ-dBase archive in rpz.warnet-ersa.net:/home                   DONE
 [INFO] syncronizing the latest RPZ-dBase to rpz.warnet-ersa.net:/etc/bind/zones-rpz         DONE
-[WARN] remote-host: rpz.warnet-ersa.net has scheduled to reboot at 07:44:05 PM WIB
+[WARN] remote-host: rpz.warnet-ersa.net has scheduled to reboot at 11:56:41 PM WIB
 [HINT] use 'shutdown -c' at host: rpz.warnet-ersa.net to abort
-[DONE] completed IN 0m:15s:909ms
+[DONE] completed IN 0m:16s:193ms
 
 TASKs based on 4'th options: DONE
 bye!
