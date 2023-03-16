@@ -93,7 +93,7 @@ processing MALWARE CATEGORY with (8) additional sources-url(s)
       moving: IP-address entries into IPV4 CATEGORY                             DONE
     acquired: 819.544 entries.
 
-processing IPV4 CATEGORY with (2) additional sources-url(s)
+processing IPV4 CATEGORY with (0) additional sources-url(s)
       fixing: bads, duplicates and false entries at IPV4                        DONE
     acquired: 28.888 entries.
 
