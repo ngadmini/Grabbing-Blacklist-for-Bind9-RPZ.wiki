@@ -116,8 +116,8 @@ processing sources-urls (6 CATEGORIES) in summary:
 you have 4 options to proceed to the next task:
    1) pruning ipv4, duplicate & sub-domain entries across CATEGORIES
    2) option [1] and rewriting ipv4 & domain entries to RPZ format-entry [db.* files]
-   3) options [1,2] and incrementing serial zones [rpz.* files]
-   4) options [1,2,3] and syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
+   3) option [2] and incrementing serial zones [rpz.* files]
+   4) option [3] and syncronizing latest [rpz.* and db.*] files to rpz.warnet-ersa.net
       WARNING: remote-host rpz.warnet-ersa.net will REBOOT due to low memory
                use 'shutdown -c' at remote-host: rpz.warnet-ersa.net to abort
   ^C) use (Ctrl+C) to quit
