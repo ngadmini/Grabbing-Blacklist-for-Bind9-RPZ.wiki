@@ -52,13 +52,13 @@ Custome bind9 PATHS
    │    ├── symlink to /etc/bind/zones-rpz/rpz.*
    │    └── symlink to /etc/bind/zones-cnf/rpz.*
    │
-   ├── dir: zones-rpz
-   │      ├── rpz.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+}
-   │      └── db.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+}
+   ├──  /etc/bind/zones-rpz
+   │    ├── rpz.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+}
+   │    └── db.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+}
    │
-   └── dir: zones-cnf
-          ├── rpz.safe and rpz.warsa
-          └── db.safe
+   └──  /etc/bind/zones-cnf
+        ├── rpz.safe and rpz.warsa
+        └── db.safe
 ```
 
 For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v9.7.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v8.5/gb4rpz-v8.5.tar.gz) to BIND9-server.
