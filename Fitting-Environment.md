@@ -13,7 +13,7 @@ below, some variables in file `grab_config` you can change and do not leave one 
       REGEX=4
       RNDC_RELOAD=yes
       RPZ_DOM=CNAME .
-      RPZ_IP4=rpz-nsip CNAME .
+      RPZ_IP4=rpz-ip CNAME .
       URLS=20
       ZONE_DIR=/etc/bind/zones-rpz
 ```
@@ -26,7 +26,7 @@ then make them as default values at file `grab_library`
         : "${REGEX:=4}"                          # fixed number of lines grab_regex
         : "${RNDC_RELOAD:=no}"                   # yes OR no
         : "${RPZ_DOM:=CNAME .}"                  # rpz policy
-        : "${RPZ_IP4:=rpz-nsip CNAME .}"         #+
+        : "${RPZ_IP4:=rpz-ip CNAME .}"         #+
         : "${URLS:=20}"                          # fixed number of lines grab_urls
         : "${ZONE_DIR:=/etc/bind/zones-rpz}"     # target dir for rsync
      }
