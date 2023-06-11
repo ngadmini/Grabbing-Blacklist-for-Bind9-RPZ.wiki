@@ -10,7 +10,7 @@
 below, some variables in file `grab_config` you can change and do not leave one of the following variables undefined.
 ```shell
       HOST=rpz.warnet-ersa.net
-      REGEX=4
+      REGEX=5
       RNDC_RELOAD=yes
       RPZ_DOM=CNAME .
       RPZ_IP4=rpz-ip CNAME .
@@ -23,7 +23,7 @@ then make them as default values at file `grab_library`
      f_dft() {   # define default values in grab_config
         printf "${_CYN} continued with default configurations\n" "${_foo}"
         : "${HOST:=rpz.warnet-ersa.net}"         # or ip-address
-        : "${REGEX:=4}"                          # fixed number of lines grab_regex
+        : "${REGEX:=5}"                          # fixed number of lines grab_regex
         : "${RNDC_RELOAD:=no}"                   # yes OR no
         : "${RPZ_DOM:=CNAME .}"                  # rpz policy
         : "${RPZ_IP4:=rpz-ip CNAME .}"         #+
@@ -61,15 +61,15 @@ Custome bind9 PATHS
         └── db.safe
 ```
 
-For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v9.9.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v8.5/gb4rpz-v8.5.tar.gz) to BIND9-server.
+For initial set-up, make a copy `db.* and rpz.*` from extracted [tar-ball file (gb4rpz-v10.0.tar.gz)](https://github.com/ngadmini/Grabbing-Blacklist-for-Bind9-RPZ/releases/download/v8.5/gb4rpz-v8.5.tar.gz) to BIND9-server.
 ```shell
     # on your linux desktop
-    ~$ grep -n "INCLUDE" v9.9/rpz.*
-    v9.9/rpz.adultaa:25:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"  
+    ~$ grep -n "INCLUDE" v10.0/rpz.*
+    v10.0/rpz.adultaa:25:$INCLUDE "/etc/bind/zones-rpz/db.adultaa"  
     ... sliced ...
 
     ~$ ssh root@your.bind9-server.example "mkdir /etc/bind/zones-rpz"
-    ~$ scp v9.9/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
+    ~$ scp v10.0/{db,rpz}.* root@your.bind9-server.example:/etc/bind/zones-rpz
     ~$ ssh root@your.bind9-server.example "ln -s /etc/bind/zones-rpz/rpz.* /etc/bind/"
 ```
 ### Change Your BIND9 Configuration Files

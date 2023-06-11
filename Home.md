@@ -10,7 +10,7 @@ set titlecolor red,yellow
 ```
 ## The Output Display
 ```shell
-starting grab_http.sh v9.9 at Thu 2023-06-01 23:27:16 WIB
+starting grab_http.sh v10.0 at Thu 2023-06-01 23:27:16 WIB
 PREPARING TASKs: check availability configuration file                          isOK
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.251   isOK
@@ -135,7 +135,7 @@ CONTINUED to :
 PERFORMING TASKs: based on 4'th options ...
 
 [1'st] TASKs:
-starting grab_duplic.sh v9.9 at Thu 2023-06-01 23:30:12 WIB
+starting grab_duplic.sh v10.0 at Thu 2023-06-01 23:30:12 WIB
 [INFO] FOUND 6 CATEGORIES: adult ipv4 malware publicite redirector trust+
 [PRUNE] duplicate entries across CATEGORIES
 pruning duplicate entries based on ADULT
@@ -169,7 +169,7 @@ pruning duplicate entries based on TRUST+               do nothing
 
 
 [2'nd] TASKs:
-starting grab_build.sh v9.9 at Thu 2023-06-01 23:31:25 WIB
+starting grab_build.sh v10.0 at Thu 2023-06-01 23:31:25 WIB
 PREPARING TASKs: check availability configuration file                          isOK
 [INFO] splitting adult CATEGORY to 715.407 entries/sub-category AND
        splitting trust+ CATEGORY to 413.361 entries/sub-category:
@@ -195,7 +195,7 @@ txt.trust+aa txt.trust+ab
 
 
 [3'th] TASKs:
-starting grab_cereal.sh v9.9 at Thu 2023-06-01 23:31:33 WIB
+starting grab_cereal.sh v10.0 at Thu 2023-06-01 23:31:33 WIB
 [INFO] check availability configuration file                            isOK
 [INFO] check availability zone-files: FOUND 13 zone-files               isOK
 [INFO] incrementing serial of zone-files:
@@ -206,7 +206,7 @@ rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+aa rpz.trust+ab
 
 
 [4'th] TASKs:
-starting grab_rsync.sh v9.9 at Thu 2023-06-01 23:31:34 WIB
+starting grab_rsync.sh v10.0 at Thu 2023-06-01 23:31:34 WIB
 [INFO] check availability configuration file                                                isOK
 [INFO] check availability: RPZ-dBase and zone-files in local-host: 172.30.252.251           isOK
 [INFO] check availability remote-host: rpz.warnet-ersa.net                                  isUP
