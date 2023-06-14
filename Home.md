@@ -157,6 +157,8 @@ pruning duplicate entries based on REDIRECTOR
 pruning duplicate entries based on TRUST+               do nothing
 
 [PRUNE] IPV4 and sub-domains if parent domain exist across CATEGORIES  DONE
+[PRUNE] invalid Top Level Domains across CATEGORIES                    DONE
+[PRUNE] turn-back pruned entries to related CATEGORIES
    turn-back pruned sub-domains to ADULT category       : 5.007.843 entries
    turn-back pruned ipv4-addresses to IPV4 category     :    17.420 entries
    turn-back pruned sub-domains to MALWARE category     :   348.279 entries
