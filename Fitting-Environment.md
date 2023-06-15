@@ -10,11 +10,11 @@
 below, some variables in file `grab_config` you can change and do not leave one of the following variables undefined.
 ```shell
       HOST=rpz.warnet-ersa.net
-      REGEX=3
+      REGEX=4
       RNDC_RELOAD=yes
       RPZ_DOM=CNAME .
       RPZ_IP4=rpz-ip CNAME .
-      URLS=20
+      URLS=19
       ZONE_DIR=/etc/bind/zones-rpz
 ```
 then make them as default values at file `grab_library`
@@ -23,7 +23,7 @@ then make them as default values at file `grab_library`
      f_dft() {   # define default values in grab_config
         printf "${_CYN} continued with default configurations\n" "${_foo}"
         : "${HOST:=rpz.warnet-ersa.net}"         # or ip-address
-        : "${REGEX:=3}"                          # fixed number of lines grab_regex
+        : "${REGEX:=4}"                          # fixed number of lines grab_regex
         : "${RNDC_RELOAD:=no}"                   # yes OR no
         : "${RPZ_DOM:=CNAME .}"                  # rpz policy
         : "${RPZ_IP4:=rpz-ip CNAME .}"         #+
