@@ -15,6 +15,7 @@ PREPARING TASKs: check availability configuration file                          
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.251   isOK
 PREPARING TASKs: check script-pack's property in local-host: 172.30.252.251     isOK
+PREPARING TASKs: check the actual longest of Top Level Domains                  isOK
 PREPARING TASKs: check availability of sources-urls (as listed in grab_urls)
        url_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             isUP
        url_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          isUP
