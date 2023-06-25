@@ -156,7 +156,7 @@ pruning duplicate entries based on REDIRECTOR
 pruning duplicate entries based on TRUST+               do nothing
 
 [PRUNE] IPV4 and sub-domains if parent domain exist across CATEGORIES    DONE
-[PRUNE] domains whose TLD is invalid                                     DONE
+[PRUNE] domains whose TLD is invalid. FOUND: 280 invalid TLDs            DONE
 [PRUNE] turn-back pruned entries to proper CATEGORIES
    turn-back pruned domains entry to ADULT category       : 4.937.189 entries
    turn-back pruned ipv4-addresses to IPV4 category       :    16.872 entries
