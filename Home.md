@@ -10,12 +10,12 @@ set titlecolor red,yellow
 ```
 ### The Output Display
 ```
-starting grab_http.sh v10.1 at Sun 2023-06-25 17:04:21 WIB
+starting grab_http.sh v10.2 at Sun 2023-06-25 17:04:21 WIB
 PREPARING TASKs: check availability configuration file                          isOK
 PREPARING TASKs: check grab_http.sh is executed by non-root privileges          isOK
 PREPARING TASKs: check required debian-packages in local-host: 172.30.252.251   isOK
-PREPARING TASKs: check the actual longest of Top Level Domains                  isOK
 PREPARING TASKs: check script-pack's property in local-host: 172.30.252.251     isOK
+PREPARING TASKs: check the actual longest of Top Level Domains                  isOK
 PREPARING TASKs: check availability of sources-urls (as listed in grab_urls)
        url_0: dsi.ut-capitole.fr/..?../adult.tar.gz                             isUP
        url_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          isUP
@@ -134,7 +134,7 @@ CONTINUED to :
 PERFORMING TASKs: based on 4'th options ...
 
 [1'st] TASKs:
-starting grab_duplic.sh v10.1 at Sun 2023-06-25 17:05:58 WIB
+starting grab_duplic.sh v10.2 at Sun 2023-06-25 17:05:58 WIB
 [INFO] FOUND 6 CATEGORIES: adult ipv4 malware publicite redirector trust+
 [PRUNE] duplicate entries across CATEGORIES
 pruning duplicate entries based on ADULT
@@ -170,7 +170,7 @@ pruning duplicate entries based on TRUST+               do nothing
 
 
 [2'nd] TASKs:
-starting grab_build.sh v10.1 at Sun 2023-06-25 17:07:26 WIB
+starting grab_build.sh v10.2 at Sun 2023-06-25 17:07:26 WIB
 PREPARING TASKs: check availability configuration file                          isOK
 [INFO] splitting adult CATEGORY to 705.313 entries/sub-category:
 txt.adultaa txt.adultab txt.adultac txt.adultad txt.adultae txt.adultaf txt.adultag 
@@ -196,7 +196,7 @@ txt.trust+aa txt.trust+ab
 
 
 [3'th] TASKs:
-starting grab_cereal.sh v10.1 at Sun 2023-06-25 17:07:35 WIB
+starting grab_cereal.sh v10.2 at Sun 2023-06-25 17:07:35 WIB
 [INFO] check availability configuration file                            isOK
 [INFO] check availability zone-files: FOUND 13 zone-files               isOK
 [INFO] incrementing serial of zone-files:
@@ -207,7 +207,7 @@ rpz.ipv4 rpz.malware rpz.publicite rpz.redirector rpz.trust+aa rpz.trust+ab
 
 
 [4'th] TASKs:
-starting grab_rsync.sh v10.1 at Sun 2023-06-25 17:07:35 WIB
+starting grab_rsync.sh v10.2 at Sun 2023-06-25 17:07:35 WIB
 [INFO] check availability configuration file                                                isOK
 [INFO] check availability: RPZ-dBase and zone-files in local-host: 172.30.252.251           isOK
 [INFO] check availability remote-host: rpz.warnet-ersa.net                                  isUP
