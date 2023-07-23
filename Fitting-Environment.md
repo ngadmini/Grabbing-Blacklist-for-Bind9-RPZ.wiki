@@ -1,10 +1,10 @@
 ### At your linux desktop workstation, check require package
 ```shell
      #package required
-     ~$ sudo apt policy curl dos2unix faketime rsync libnet-netmask-perl
+     ~$ sudo apt policy curl dos2unix faketime idn rsync libnet-netmask-perl
 
      #IF not, install with
-     ~$ sudo apt install -y curl dos2unix faketime rsync libnet-netmask-perl
+     ~$ sudo apt install -y curl dos2unix faketime idn rsync libnet-netmask-perl
 ```
 ### Modify grab_config to Your BIND9-server environment
 below, some variables in file `grab_config` you can change and do not leave one of the following variables undefined.
