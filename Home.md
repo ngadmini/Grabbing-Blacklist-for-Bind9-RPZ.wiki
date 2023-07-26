@@ -46,7 +46,7 @@ PERFORMING TASKs: initiating CATEGORY of domains
    PUBLICITE: dsi.ut-capitole.fr/..?../publicite.tar.gz                         DONE
   REDIRECTOR: dsi.ut-capitole.fr/..?../redirector.tar.gz                        DONE
          VPN: dsi.ut-capitole.fr/..?../vpn.tar.gz                               DONE
-  initiating: adult ipv4 malware publicite redirector trust+ (6 CATEGORIES)
+ categorized: adult ipv4 malware publicite redirector trust+ (6 CATEGORIES)
 
 processing TRUST+ CATEGORY with (2) additional sources-url(s)
       grab_1: dsi.ut-capitole.fr/..?../gambling.tar.gz                          DONE
