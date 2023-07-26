@@ -6,8 +6,8 @@ echo "$USER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee -a /etc/sudoers
 - [x] your linux desktop and BIND9-server, both must configure to use passwordless for ssh and scp connections
 ```shell
     ~$ grep -n "alias\s\(_ssh\|_snc\)" grab_library
-    14:alias _ssh="ssh -q -T -c aes128-ctr -o Compression=no -x"
-    17:alias _rsync="rsync -rtxX -e 'ssh -q -T -c aes128-ctr -o Compression=no -x'"
+    12:alias _ssh="ssh -q -T -c aes128-ctr -o Compression=no -x"
+    15:alias _rsync="rsync -rtxX -e 'ssh -q -T -c aes128-ctr -o Compression=no -x'"
 ```
 ## Create SSH Key
 ```shell
