@@ -20,14 +20,14 @@ below, some variables in file `grab_config` you can change and do not leave one 
 then make them as default values at file `grab_library`
 ```shell
      ~$ nano +$(grep -n 'f_dft()' grab_library | cut -d: -f1) grab_library
-     f_dft() {   # define default values in grab_config
-        printf "${_CYN} continued with default configurations\n" "${_foo}"
-        : "${HOST:=rpz.warnet-ersa.net}"         # or ip-address
-        : "${REGEX:=4}"                          # fixed number of lines grab_regex
+     f_dft() {   # fallback to these default values if grab_config missing or missconfigured
+        printf "\n${_wn0} ${_CYN} continued with default configurations\n" "${_foo}"
+        : "${HOST:=rpz.warnet-ersa.net}"         # OR ip-address
+        : "${REGEX:=2}"                          # fix number of lines grab_regex
         : "${RNDC_RELOAD:=no}"                   # yes OR no
         : "${RPZ_DOM:=CNAME .}"                  # rpz policy
         : "${RPZ_IP4:=rpz-ip CNAME .}"           #+
-        : "${URLS:=20}"                          # fixed number of lines grab_urls
+        : "${URLS:=19}"                          # fix number of lines grab_urls
         : "${ZONE_DIR:=/etc/bind/zones-rpz}"     # target dir for rsync
      }
 ```
