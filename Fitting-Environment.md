@@ -53,8 +53,8 @@ Custome bind9 PATHS
    │    └── symlink to /etc/bind/zones-cnf/rpz.*
    │
    ├──  /etc/bind/zones-rpz
-   │    ├── rpz.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+aa, trust+ab}
-   │    └── db.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+aa, trust+ab}
+   │    ├── rpz.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+aa, trust+ab, trust+ac}
+   │    └── db.{adulta{a, b, c, d, e, f, g}, ipv4, malware, publicite, redirector, trust+aa, trust+ab, trust+ac}
    │
    └──  /etc/bind/zones-cnf
         ├── rpz.safe and rpz.warsa
@@ -120,6 +120,7 @@ view "trusted" {
       zone "safe.domain";
       zone "trust+aa.domain";
       zone "trust+ab.domain";
+      zone "trust+ac.domain";
       } break-dnssec yes qname-wait-recurse no nsip-wait-recurse no max-policy-ttl 604800;
    include "/etc/bind/zones.rfc1918";	# we don't use reverse-zone
    include "/etc/bind/named.conf.default-zones";
@@ -153,5 +154,6 @@ zone "redirector.domain" {type master;check-names ignore;file "/etc/bind/rpz.red
 zone "safe.domain" {type master;check-names ignore;file "/etc/bind/rpz.safe";};
 zone "trust+aa.domain" {type master;check-names ignore;file "/etc/bind/rpz.trust+aa";};
 zone "trust+ab.domain" {type master;check-names ignore;file "/etc/bind/rpz.trust+ab";};
+zone "trust+ac.domain" {type master;check-names ignore;file "/etc/bind/rpz.trust+ac";};
 zone "warnet-ersa.net" {type master;file "/etc/bind/rpz.warsa";};
 ```
